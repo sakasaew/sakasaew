@@ -4,7 +4,7 @@
 
 ## 技術スタック
 
-- HTML / JavaScript（静的サイト。Cloudflare Pages 側のビルドは不要）
+- HTML / JavaScript（静的サイト。Cloudflare Pages は `npm run build` で公開するファイルだけを `dist/` にコピーして配信）
 - [Tailwind CSS v4](https://tailwindcss.com/) — `@tailwindcss/cli` でビルドした `tailwind.css` をコミットして配信（CDN は使わない）
 - Google Apps Script（GAS）— お問い合わせフォームの受け口（通知メール・自動返信・スプレッドシート記録）
 - Stripe Payment Link — Web サービスの決済（審査通過後に有効化予定。現在は `COMING SOON`）
@@ -145,6 +145,8 @@ NG:  田中工業所_CI_reg.png
 ## デプロイ
 
 `main` ブランチへ push すると、Cloudflare Pages で自動デプロイされます（本番: https://sakasaew.com）。プルリクエストごとにプレビュー URL も作られます。
+
+Cloudflare Pages の設定は、ビルドコマンド `npm run build`、出力ディレクトリ `dist` です。`scripts/build-dist.mjs` が公開するファイルだけを `dist/` にコピーするので、`CLAUDE.md`・`README.md`・`docs/`・`.claude/`・`package.json` などはサイトに載りません。配信したくないファイルを足したときは、このスクリプトの `EXCLUDE` に追加してください。
 
 ## ナビゲーション/フッターの同期について
 
