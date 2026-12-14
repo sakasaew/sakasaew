@@ -44,8 +44,17 @@
 
 ## 関連サービス
 - **まなびやさかさま** — https://school.sakasaew.com
-  - 別リポジトリ `school-sakasaew/school-sakasaew`（同じく Cloudflare Pages）
-  - ファイル: `C:/Users/yamam/Documents/01_work/_sakasa_ma/school/index.html`
+  - 別リポジトリ `sakasaew/school-sakasaew`（同じく Cloudflare Pages。Tailwind v4 のビルド済み `tailwind.css` を配信）
+  - PC 上の場所: `C:/Users/yamam/Documents/01_work/_sakasa_ma/school/index.html`
+- **山村書店** — https://www.yamamurabook.shop
+  - 別リポジトリ `sakasaew/yamamurabooks`（Cloudflare Pages。Tailwind は v3）
+
+## 作業の進め方
+- Claude への指示は、どの入口（VS Code・デスクトップアプリ・クラウド）から出してもよい
+- **同じリポジトリを、複数のセッションで同時に触らない**。作業を始める前に `git log` と `git status` で最新の状態を確認する
+- Claude は PC のドライブ（C ドライブなど）を見られない前提で作業する。指示や素材は、Google ドライブに置いたファイルの URL で共有する
+- 作業ログと指示ファイルは、PC の C ドライブと Google ドライブ（PC では I ドライブ）に残している
+- 外付けの F ドライブは使わない（以前の作業場所）
 
 ## 開発上の注意
 - Tailwind は v4 のビルド済み CSS を使用。v3 系（`cdn.tailwindcss.com`）やブラウザ版 CDN と混在させない
