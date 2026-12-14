@@ -5,3 +5,6 @@ node_modules/
 
 # Claude Security プラグインのスキャン結果（脆弱性情報を含むため公開しない）
 CLAUDE-SECURITY-*/
+
+# Cloudflare Pages の配信用（npm run build で生成）
+dist/

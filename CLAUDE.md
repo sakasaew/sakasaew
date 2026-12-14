@@ -3,10 +3,12 @@
 ## ホスティング・デプロイ
 - **Cloudflare Pages** でホスティング
 - GitHub リポジトリ `sakasaew/sakasaew` の `main` ブランチへの push で自動デプロイ
+- Cloudflare Pages の設定: ビルドコマンド `npm run build`、出力ディレクトリ `dist`
+  - `scripts/build-dist.mjs` が、公開するファイルだけを `dist/` にコピーする。`CLAUDE.md`・`README.md`・`docs/`・`.claude/`・`package.json` などは配信しない
 - 本番URL: https://sakasaew.com
 
 ## 技術スタック
-- **静的 HTML**（Cloudflare Pages 側のビルドは不要。ビルド済み `tailwind.css` をコミットして配信）
+- **静的 HTML**（ビルド済み `tailwind.css` をコミットして配信。Cloudflare Pages 側では CSS をビルドせず、ファイルを `dist/` にコピーするだけ）
 - **Tailwind CSS v4** — `@tailwindcss/cli` でビルドした `tailwind.css` を各ページが `<link>` で読み込む
   - ソースは `tailwind.input.css`（`@theme` とカスタムクラス）。CDN（`@tailwindcss/browser`）は使わない
   - HTML / JS のクラスを変更したら `npm install && npm run build:css` で `tailwind.css` を再生成してコミットする
@@ -60,6 +62,7 @@
 - Tailwind は v4 のビルド済み CSS を使用。v3 系（`cdn.tailwindcss.com`）やブラウザ版 CDN と混在させない
 - `bg-footer` / `text-muted` などのカスタムクラスは `tailwind.input.css` の `@theme` で定義
 - 新規ページを作るときは既存ページの head（`tailwind.css`・フォント）を流用し、`package.json` の `build:css` の `--content` にそのページを追加して再ビルドする
+- 配信したくないファイルやフォルダをリポジトリに足したときは、`scripts/build-dist.mjs` の `EXCLUDE` に追加する（ドットで始まる名前と `.md` は自動で除外される）
 - 画像は WebP（横幅 最大1600px、hero は1920px）を使う。ファーストビュー外の `<img>` には `loading="lazy" decoding="async"` を付ける
 - `<script src>` は `defer` を付けて読み込む。`.reveal` の `transition` は `tailwind.input.css`（レイヤー外）で定義しているため、`delay-*` ユーティリティでは上書きされない。遅延は `style="transition-delay:…"` で指定する
 - Stripe の申し込みボタンは現在 `COMING SOON`（disabled button）。審査通過後に TODO コメントに従って有効化する
