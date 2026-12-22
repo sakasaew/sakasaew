@@ -186,7 +186,7 @@ function renderWebItems(container) {
          class="group bg-white p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
         <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
         <h3 class="text-base font-medium group-hover:text-footer transition-colors">${title}</h3>
-        <p class="text-sm text-muted leading-loose">${desc}</p>
+        <p class="text-sm text-muted leading-relaxed">${desc}</p>
         <span class="text-muted group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform mt-auto pt-2"><svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg></span>
       </a>
     `);
@@ -212,7 +212,7 @@ function renderImageItems(container, items) {
           ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
             <h3 class="text-sm font-medium">${title}</h3>${extIcon}
           </a>` : `<h3 class="text-sm font-medium">${title}</h3>`}
-          <p class="text-sm text-muted leading-loose">${desc}</p>
+          <p class="text-sm text-muted leading-relaxed">${desc}</p>
           ${note ? `<p class="relative mt-2 rounded-xl bg-gray-100 px-3 py-2 text-xs text-muted leading-relaxed"><span class="absolute -top-1 left-4 w-2 h-2 rotate-45 bg-gray-100" aria-hidden="true"></span>${note}</p>` : ''}
         </div>
       </div>
