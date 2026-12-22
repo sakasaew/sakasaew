@@ -76,30 +76,6 @@ const graphicItems = [
     ],
   },
   {
-    tag:      'VI',
-    title:    'テックプレッソ株式会社',
-    desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
-    url:      'https://tecpresso.co.jp/',
-    images:   [{ src: 'images/cypherlayer-vi.webp', alt: 'テックプレッソ株式会社 VI' }],
-    contain:  true,
-  },
-  {
-    tag:      'CI',
-    title:    '柳ヶ瀬技研株式会社',
-    desc:     'CIデザイン制作／ディレクション',
-    url:      'https://yanagase.tech/',
-    images:   [{ src: 'images/yanagase-ci.webp', alt: '柳ヶ瀬技研株式会社 CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'VI / CI',
-    title:    '株式会社田中工業所',
-    desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://tanaka-kgs.co.jp/',
-    images:   [{ src: 'images/tanaka-kgs-ci.webp', alt: '株式会社田中工業所 CI' }],
-    contain:  true,
-  },
-  {
     tag:      'Signage',
     title:    '株式会社田中工業所',
     desc:     '養老鉄道からも見える、木戸工場に設置する看板を制作しました。',
@@ -119,30 +95,6 @@ const graphicItems = [
     desc:     '変形名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://www.instagram.com/littleflowercoffee/',
     images:   [{ src: 'images/littleflower-namecard.webp', alt: 'リトルフラワーコーヒー 変形名刺' }],
-  },
-  {
-    tag:      'CI / Business Card',
-    title:    '株式会社MEBAE',
-    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://mebae-re.com/',
-    images:   [{ src: 'images/MEBAE_CI-01.webp', alt: '株式会社MEBAE CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'CI / Business Card',
-    title:    'KUMADE株式会社',
-    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://kumade-kk.com/',
-    images:   [{ src: 'images/KUMADE_CI-01.webp', alt: 'KUMADE株式会社 CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'VI',
-    title:    'まるまど',
-    desc:     'VIデザイン制作／ディレクション／ブランディング相談',
-    url:      'https://www.instagram.com/marumado_cafe/',
-    images:   [{ src: 'images/marumado-logo-01.webp', alt: 'まるまど ロゴ' }],
-    contain:  true,
   },
   {
     tag:      'Pamphlet / Poster',
@@ -172,6 +124,58 @@ const graphicItems = [
   },
 ];
 
+// ロゴ・CI / VI
+const identityItems = [
+  {
+    tag:      'VI',
+    title:    'テックプレッソ株式会社',
+    desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
+    url:      'https://tecpresso.co.jp/',
+    images:   [{ src: 'images/cypherlayer-vi.webp', alt: 'テックプレッソ株式会社 VI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI',
+    title:    '柳ヶ瀬技研株式会社',
+    desc:     'CIデザイン制作／ディレクション',
+    url:      'https://yanagase.tech/',
+    images:   [{ src: 'images/yanagase-ci.webp', alt: '柳ヶ瀬技研株式会社 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'VI / CI',
+    title:    '株式会社田中工業所',
+    desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://tanaka-kgs.co.jp/',
+    images:   [{ src: 'images/tanaka-kgs-ci.webp', alt: '株式会社田中工業所 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI / Business Card',
+    title:    '株式会社MEBAE',
+    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://mebae-re.com/',
+    images:   [{ src: 'images/MEBAE_CI-01.webp', alt: '株式会社MEBAE CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI / Business Card',
+    title:    'KUMADE株式会社',
+    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://kumade-kk.com/',
+    images:   [{ src: 'images/KUMADE_CI-01.webp', alt: 'KUMADE株式会社 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'VI',
+    title:    'まるまど',
+    desc:     'VIデザイン制作／ディレクション／ブランディング相談',
+    url:      'https://www.instagram.com/marumado_cafe/',
+    images:   [{ src: 'images/marumado-logo-01.webp', alt: 'まるまど ロゴ' }],
+    contain:  true,
+  },
+];
+
 /* ── レンダリング ── */
 
 function renderWebItems(container) {
@@ -188,8 +192,8 @@ function renderWebItems(container) {
   });
 }
 
-function renderGraphicItems(container) {
-  graphicItems.forEach(({ tag, title, desc, url, images, contain }) => {
+function renderImageItems(container, items) {
+  items.forEach(({ tag, title, desc, url, images, contain }) => {
     const fit = contain ? 'object-contain p-4' : 'object-cover';
     const thumb = images[0];
     const imagesJson = JSON.stringify(images).replace(/"/g, '&quot;');
@@ -218,6 +222,8 @@ function renderGraphicItems(container) {
 document.addEventListener('DOMContentLoaded', () => {
   const webGrid     = document.getElementById('web-grid');
   const graphicGrid = document.getElementById('graphic-grid');
+  const identityGrid = document.getElementById('identity-grid');
   if (webGrid)     renderWebItems(webGrid);
-  if (graphicGrid) renderGraphicItems(graphicGrid);
+  if (graphicGrid)  renderImageItems(graphicGrid, graphicItems);
+  if (identityGrid) renderImageItems(identityGrid, identityItems);
 });
