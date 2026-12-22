@@ -64,6 +64,15 @@ const webItems = [
 // images[0] がサムネイル。複数枚の場合はライトボックスで全件表示
 const graphicItems = [
   {
+    tag:      'Pamphlet',
+    title:    'むすび治療院',
+    desc:     '名刺サイズ三つ折りパンフレットデザイン制作',
+    images:   [
+      { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
+      { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
+    ],
+  },
+  {
     tag:      'VI',
     title:    'テックプレッソ株式会社',
     desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
@@ -156,15 +165,6 @@ const graphicItems = [
       { src: 'images/Makuake_09-1024x500.jpg',       alt: 'Maple Market 商品ページ' },
       { src: 'images/Makuake_05-06-1024x999.jpg',    alt: 'Maple Market 商品ページ' },
       { src: 'images/Makuake_12-1024x500.jpg',       alt: 'Maple Market 商品ページ' },
-    ],
-  },
-  {
-    tag:      'Pamphlet',
-    title:    'むすび治療院',
-    desc:     '名刺サイズ三つ折りパンフレットデザイン制作',
-    images:   [
-      { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
-      { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
     ],
   },
 ];
