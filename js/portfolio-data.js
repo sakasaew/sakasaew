@@ -78,7 +78,8 @@ const graphicItems = [
   {
     tag:      'Signage',
     title:    '株式会社田中工業所',
-    desc:     '養老鉄道からも見える、木戸工場に設置する看板を制作しました。',
+    desc:     '看板デザイン制作',
+    note:     '養老鉄道からも見える、木戸工場に設置する看板です。',
     url:      'https://tanaka-kgs.co.jp/',
     images:   [{ src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' }],
   },
@@ -193,7 +194,7 @@ function renderWebItems(container) {
 }
 
 function renderImageItems(container, items) {
-  items.forEach(({ tag, title, desc, url, images, contain }) => {
+  items.forEach(({ tag, title, desc, url, images, contain, note }) => {
     const fit = contain ? 'object-contain p-4' : 'object-cover';
     const thumb = images[0];
     const imagesJson = JSON.stringify(images).replace(/"/g, '&quot;');
@@ -212,6 +213,7 @@ function renderImageItems(container, items) {
             <h3 class="text-sm font-medium">${title}</h3>${extIcon}
           </a>` : `<h3 class="text-sm font-medium">${title}</h3>`}
           <p class="text-sm text-muted leading-loose">${desc}</p>
+          ${note ? `<p class="relative mt-2 rounded-xl bg-gray-100 px-3 py-2 text-xs text-muted leading-relaxed"><span class="absolute -top-1 left-4 w-2 h-2 rotate-45 bg-gray-100" aria-hidden="true"></span>${note}</p>` : ''}
         </div>
       </div>
     `);
