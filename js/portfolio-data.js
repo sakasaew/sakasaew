@@ -70,6 +70,8 @@ const graphicItems = [
     images:   [
       { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
       { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
+      { src: 'images/musubi-pamphlet-03.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット デザインデータ（表）' },
+      { src: 'images/musubi-pamphlet-04.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット デザインデータ（裏）' },
     ],
   },
   {
