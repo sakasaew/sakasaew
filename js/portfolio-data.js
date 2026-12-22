@@ -66,7 +66,7 @@ const graphicItems = [
   {
     tag:      'Pamphlet',
     title:    'むすび治療院',
-    desc:     '名刺サイズ三つ折りパンフレットデザイン制作',
+    desc:     '名刺サイズ三つ折りパンフレットデザイン制作／ディレクション',
     images:   [
       { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
       { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
