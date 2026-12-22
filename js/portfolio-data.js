@@ -79,7 +79,7 @@ const graphicItems = [
     tag:      'Signage',
     title:    '株式会社田中工業所',
     desc:     '看板デザイン制作／ディレクション',
-    note:     '養老鉄道からも見える、木戸工場にあります。',
+    note:     '養老鉄道からも見える、木戸工場にあります！',
     url:      'https://tanaka-kgs.co.jp/',
     images:   [{ src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' }],
   },
