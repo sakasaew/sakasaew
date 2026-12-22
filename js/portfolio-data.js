@@ -78,7 +78,7 @@ const graphicItems = [
   {
     tag:      'Signage',
     title:    '株式会社田中工業所',
-    desc:     '看板デザイン制作',
+    desc:     '看板デザイン制作／ディレクション',
     note:     '養老鉄道からも見える、木戸工場に設置する看板です。',
     url:      'https://tanaka-kgs.co.jp/',
     images:   [{ src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' }],
@@ -86,7 +86,7 @@ const graphicItems = [
   {
     tag:      'Business Card',
     title:    '株式会社田中工業所',
-    desc:     '名刺デザイン制作',
+    desc:     '名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://tanaka-kgs.co.jp/',
     images:   [{ src: 'images/tanaka-kgs-namecard.webp', alt: '株式会社田中工業所 名刺' }],
   },
