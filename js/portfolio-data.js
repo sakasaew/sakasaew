@@ -158,6 +158,15 @@ const graphicItems = [
       { src: 'images/Makuake_12-1024x500.jpg',       alt: 'Maple Market 商品ページ' },
     ],
   },
+  {
+    tag:      'Pamphlet',
+    title:    'むすび治療院',
+    desc:     '名刺サイズ三つ折りパンフレットデザイン制作',
+    images:   [
+      { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
+      { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
+    ],
+  },
 ];
 
 /* ── レンダリング ── */
@@ -192,9 +201,9 @@ function renderGraphicItems(container) {
         </div>
         <div class="flex flex-col gap-1">
           <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
-          <a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
+          ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
             <h3 class="text-sm font-medium">${title}</h3>${extIcon}
-          </a>
+          </a>` : `<h3 class="text-sm font-medium">${title}</h3>`}
           <p class="text-sm text-muted leading-loose">${desc}</p>
         </div>
       </div>
