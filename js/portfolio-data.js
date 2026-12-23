@@ -180,6 +180,13 @@ const identityItems = [
   },
 ];
 
+// スマホの2列表示で、言葉の途中で折り返さないように、改行してよい位置を入れる
+// （<wbr> の位置だけで折り返すのは max-md:break-keep を付けた要素）
+const withBreaks = (text) => text
+  .replace(/(／|・|、|）|株式会社|工場に|からも|向け)/g, '$1<wbr>')
+  .replace(/(（|株式会社|デザイン|ディレクション|ブランディング|制作|相談|監修|管理|コーポレート|サイト|パンフレット|ポスター|画像|三つ折り|サービス|専用|マイスター|ジャケット|ポール|ステリ|感染症|モントリート|LP)/g, '<wbr>$1');
+const KEEP = 'max-md:break-keep max-md:[overflow-wrap:anywhere]';
+
 /* ── レンダリング ── */
 
 function renderWebItems(container) {
@@ -188,8 +195,8 @@ function renderWebItems(container) {
       <a href="${url}" target="_blank" rel="noopener"
          class="group bg-white p-4 md:p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
         <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
-        <h3 class="text-base font-medium group-hover:text-footer transition-colors">${title}</h3>
-        <p class="text-sm text-muted leading-relaxed">${desc}</p>
+        <h3 class="text-base font-medium group-hover:text-footer transition-colors ${KEEP}">${withBreaks(title)}</h3>
+        <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
         <span class="text-muted group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform mt-auto pt-2"><svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg></span>
       </a>
     `);
@@ -213,10 +220,10 @@ function renderImageItems(container, items) {
         <div class="flex flex-col gap-1">
           <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
           ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
-            <h3 class="text-sm font-medium">${title}</h3>${extIcon}
-          </a>` : `<h3 class="text-sm font-medium">${title}</h3>`}
-          <p class="text-sm text-muted leading-relaxed">${desc}</p>
-          ${note ? `<p class="relative mt-2 rounded-xl bg-gray-100 px-3 py-2 text-xs text-muted leading-relaxed"><span class="absolute -top-1 left-4 w-2 h-2 rotate-45 bg-gray-100" aria-hidden="true"></span>${note}</p>` : ''}
+            <h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>${extIcon}
+          </a>` : `<h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>`}
+          <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
+          ${note ? `<p class="relative mt-2 rounded-xl bg-gray-100 px-3 py-2 text-xs text-muted leading-relaxed ${KEEP}"><span class="absolute -top-1 left-4 w-2 h-2 rotate-45 bg-gray-100" aria-hidden="true"></span>${withBreaks(note)}</p>` : ''}
         </div>
       </div>
     `);
