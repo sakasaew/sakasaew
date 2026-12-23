@@ -186,7 +186,7 @@ function renderWebItems(container) {
   webItems.forEach(({ tag, title, desc, url }) => {
     container.insertAdjacentHTML('beforeend', `
       <a href="${url}" target="_blank" rel="noopener"
-         class="group bg-white p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
+         class="group bg-white p-4 md:p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
         <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
         <h3 class="text-base font-medium group-hover:text-footer transition-colors">${title}</h3>
         <p class="text-sm text-muted leading-relaxed">${desc}</p>
