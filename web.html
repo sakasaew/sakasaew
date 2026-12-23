@@ -136,6 +136,153 @@
         <li><a href="about.html"     class="text-muted">ABOUT</a></li>
         <li><a href="portfolio.html" class="text-muted">PORTFOLIO</a></li>
         <li><a href="web.html"       class="inline-flex items-center gap-2 text-black"><span class="nav-active-line block w-4 h-px bg-footer origin-left"></span>WEB SERVICE / つくる</a></li>
+        <li><a href="contact.html"   class="text-muted">CONTACT</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="relative h-[50vh] min-h-[320px] flex items-center pt-16">
+      <div class="absolute inset-0 overflow-hidden">
+        <img src="images/IMG_9676-3-scaled.webp"
+             alt="Webサイト制作サービス" fetchpriority="high"
+             class="hero-parallax absolute top-1/2 left-0 w-full h-[150%] object-cover object-center will-change-transform"
+             style="filter: saturate(0.08)" />
+        <div class="absolute inset-0 bg-black/55"></div>
+      </div>
+      <div class="relative max-w-6xl mx-auto px-8 text-center">
+        <h1 class="hero-line text-3xl md:text-5xl font-mincho text-white tracking-wide mb-4">つくる</h1>
+        <p class="hero-line text-xs tracking-[0.4rem] text-white/80" style="transition-delay:0.15s">WEB DESIGN SERVICE</p>
+      </div>
+    </section>
+
+    <!-- 3つの特長 -->
+    <section class="py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-8 grid md:grid-cols-12 gap-16">
+        <div class="md:col-span-3 flex flex-col gap-4">
+          <span class="text-xs tracking-[0.4rem] text-muted">FEATURES</span>
+          <span class="block w-8 h-px bg-footer"></span>
+        </div>
+        <div class="md:col-span-9">
+          <h2 class="text-xl font-mincho tracking-[0.1rem] mb-12 reveal">さかさまのWebサービス、3つの特長</h2>
+          <div class="grid md:grid-cols-3 gap-10">
+            <div class="flex flex-col gap-4 reveal">
+              <span class="text-xs tracking-[0.3rem] text-footer">01</span>
+              <h3 class="text-base font-mincho leading-relaxed">デザイナーが作る、<br />わかりやすいWebサイト</h3>
+              <p class="text-sm leading-loose text-muted">中の人、本屋さんもやっていますが、じつはデザイン歴19年以上のどっぷりクリエイティブ界隈の者です。見た目も機能も、しっかり設計・構築します。</p>
+            </div>
+            <div class="flex flex-col gap-4 reveal" style="transition-delay:0.05s">
+              <span class="text-xs tracking-[0.3rem] text-footer">02</span>
+              <h3 class="text-base font-mincho leading-relaxed">制作から保守まで<br />まるごとおまかせ</h3>
+              <p class="text-sm leading-loose text-muted">小規模な事業を展開する方限定で、Web制作・公開後の更新・ドメイン管理・SSL維持までまるごとおまかせでサポート。制作会社に依頼するのもなぁ…というくらいのちょっとした「困った」もお任せください。</p>
+            </div>
+            <div class="flex flex-col gap-4 reveal" style="transition-delay:0.1s">
+              <span class="text-xs tracking-[0.3rem] text-footer">03</span>
+              <h3 class="text-base font-mincho leading-relaxed">書店でのご縁を大切に、<br />身近な相談窓口として</h3>
+              <p class="text-sm leading-loose text-muted">Webやデジタルに関するお悩みはありませんか。Web制作のことだけでなく、パソコン・スマホの操作やデジタルツールの疑問なども、遠慮なくどうぞ。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- プラン一覧 -->
+    <section class="py-28 bg-gray-50 border-t border-gray-100">
+      <div class="max-w-6xl mx-auto px-8">
+        <div class="grid md:grid-cols-12 gap-16 mb-16">
+          <div class="md:col-span-3 flex flex-col gap-4">
+            <span class="text-xs tracking-[0.4rem] text-muted">PLANS</span>
+            <span class="block w-8 h-px bg-footer"></span>
+          </div>
+          <div class="md:col-span-9 reveal">
+            <h2 class="text-xl font-mincho tracking-[0.1rem]">プラン一覧</h2>
+          </div>
+        </div>
+
+        <!-- プランカード -->
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <!-- つくって、おまかせ（おすすめ） -->
+          <div class="plan-card bg-white border-2 border-muted/40 p-8 flex flex-col gap-6 reveal md:col-span-2">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-block text-[10px] tracking-[0.15rem] bg-muted text-white px-3 py-1">おすすめ</span>
+              <span class="inline-block text-[10px] tracking-[0.15rem] border border-muted/40 text-muted px-3 py-1">月額サブスク</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 class="text-2xl font-mincho tracking-wide">つくって、おまかせ</h3>
+              <p class="text-sm text-muted">月額 10,000円（税別）/ 1年契約・ドメイン込み</p>
+            </div>
+            <p class="text-base leading-loose text-muted border-l-2 border-muted/30 pl-4">
+              初期費用ゼロ。作って終わりじゃない、管理・保守からちょっとした修正まで対応可能。
+            </p>
+            <div class="md:grid md:grid-cols-2 md:gap-8 flex flex-col gap-6">
+              <div class="grid sm:grid-cols-2 md:grid-cols-1 gap-x-8 gap-y-2">
+                <div class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                  <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                  <p class="text-sm leading-relaxed text-muted">「つくるだけ」買い切りプランの制作内容をすべて含みます（ドメイン代は月額に含まれます）</p>
+                </div>
+                <div class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                  <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                  <p class="text-sm leading-relaxed text-muted">1ページ縦スクロールサイトの制作・公開</p>
+                </div>
+                <div class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                  <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                  <p class="text-sm leading-relaxed text-muted">ドメイン取得・更新・SSL管理</p>
+                </div>
+                <div class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                  <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                  <p class="text-sm leading-relaxed text-muted">文字・写真の差し替え、月2件まで</p>
+                </div>
+                <div class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                  <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                  <p class="text-sm leading-relaxed text-muted">LINEなどで気軽に相談</p>
+                </div>
+              </div>
+              <!-- 実例サイトプレビュー -->
+              <div class="border border-gray-200 overflow-hidden">
+                <div class="relative overflow-hidden aspect-video pointer-events-none bg-white">
+                  <iframe src="https://school.sakasaew.com" title="実例サイト – まなびやさかさま" loading="lazy"
+                          class="absolute top-0 left-0 w-[300%] h-[300%] scale-[0.333] origin-top-left border-0"></iframe>
+                </div>
+                <a href="https://school.sakasaew.com" target="_blank" rel="noopener"
+                   class="flex items-center justify-between bg-gray-50 border-t border-gray-200 px-4 py-2 text-xs tracking-[0.15rem] text-muted hover:text-black transition-colors">
+                  <span>実例イメージ ─ school.sakasaew.com</span>
+                  <svg class="w-3 h-3 shrink-0" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg>
+                </a>
+              </div>
+            </div>
+            <button disabled class="mt-2 w-full flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-6 py-3.5 text-muted/50 cursor-not-allowed">
+              <span>お申し込みは<br class="md:hidden">こちら</span>
+              <span class="text-[10px] tracking-[0.1rem] bg-gray-100 text-muted/50 px-2 py-1">COMING SOON</span>
+            </button>
+            <!-- TODO: Stripe審査通過後、上のbuttonを削除して下のaタグのコメントを外す（URLをStripeのPayment Linkに差し替え）
+            <a href="https://buy.stripe.com/9B65kFftA02fe561yC57W00" target="_blank" rel="noopener"
+               class="mt-2 w-full flex items-center justify-between border border-muted text-xs tracking-[0.18rem] px-6 py-3.5 text-muted hover:bg-muted hover:text-white transition-colors">
+              お申し込みはこちら
+              <span class="text-[10px]">→</span>
+            </a>
+            -->
+          </div>
+
+          <!-- ちょこっと、おまかせ -->
+          <div class="plan-card bg-white border border-gray-200 p-8 flex flex-col gap-6 reveal">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-block text-[10px] tracking-[0.15rem] border border-muted/40 text-muted px-3 py-1">月額サブスク</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 class="text-xl font-mincho tracking-wide">ちょこっと、おまかせ</h3>
+              <p class="text-sm text-muted">月額 5,000円（税別）</p>
+            </div>
+            <p class="text-sm leading-loose text-muted border-l-2 border-gray-200 pl-4">
+              自社サイトを、長く大切に管理。気軽に相談。
+            </p>
+            <ul class="flex flex-col gap-1">
+              <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
+                <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
+                <p class="text-sm leading-relaxed text-muted">文字・写真の差し替え、月2件まで</p>
+              </li>
               <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                 <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
                 <p class="text-sm leading-relaxed text-muted">ドメイン維持・SSL・表示確認（ドメインの取得・維持費用は月額に含まれません）</p>
