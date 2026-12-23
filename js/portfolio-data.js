@@ -194,7 +194,7 @@ function renderWebItems(container) {
     container.insertAdjacentHTML('beforeend', `
       <a href="${url}" target="_blank" rel="noopener"
          class="group bg-white p-4 md:p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
-        <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
+        <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
         <h3 class="text-base font-medium group-hover:text-footer transition-colors ${KEEP}">${withBreaks(title)}</h3>
         <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
         <span class="text-muted group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform mt-auto pt-2"><svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg></span>
@@ -218,7 +218,7 @@ function renderImageItems(container, items) {
           ${multi ? `<span class="absolute bottom-2 right-2 bg-black/50 text-white text-xs px-1.5 py-0.5 tracking-widest">${images.length}</span>` : ''}
         </div>
         <div class="flex flex-col gap-1">
-          <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
+          <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
           ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
             <h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>${extIcon}
           </a>` : `<h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>`}
