@@ -31,8 +31,8 @@ requestAnimationFrame(updateHeroBg);
 const scrollBtn = document.getElementById('scroll-btn');
 scrollBtn.addEventListener('click', () => {
   scrollBtn.classList.add('upright');
-  setTimeout(() => document.getElementById('mission').scrollIntoView({ behavior: 'smooth' }), 700);
-  setTimeout(() => scrollBtn.classList.remove('upright'), 2500);
+  setTimeout(() => document.getElementById('mission').scrollIntoView({ behavior: 'smooth' }), 1100);
+  setTimeout(() => scrollBtn.classList.remove('upright'), 3000);
 });
 
 /* ── シンボル：最初は逆さま。タップするたびに、ひっくり返る ── */
