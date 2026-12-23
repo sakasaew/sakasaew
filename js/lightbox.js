@@ -17,7 +17,6 @@
   ].join(';');
 
   overlay.innerHTML = `
-    <style>@media (max-width:767px){#lb-prev,#lb-next{top:auto!important;bottom:0.75rem!important;transform:none!important}}</style>
     <button id="lb-close" aria-label="閉じる" style="position:absolute;z-index:2;top:0.75rem;right:0.75rem;width:2.75rem;height:2.75rem;border-radius:50%;color:#fff;font-size:2rem;background:rgba(0,0,0,0.5);border:none;cursor:pointer;line-height:1;">&times;</button>
     <button id="lb-prev" aria-label="前へ" style="position:absolute;z-index:2;left:0.5rem;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;border-radius:50%;color:#fff;font-size:2.5rem;background:rgba(0,0,0,0.4);border:none;cursor:pointer;line-height:1;">&#8249;</button>
     <div style="max-width:90vw;max-height:90vh;max-height:100dvh;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
