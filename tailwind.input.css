@@ -29,6 +29,12 @@ select option { padding: 10px 8px; }
 [aria-pressed="true"] > .symbol-flip { transform: rotate(0deg); }
 @media (prefers-reduced-motion: reduce) { .symbol-flip { transition: none; } }
 
+/* スマホでは行間と文字間を詰めて、長く見えないようにする（PC はそのまま） */
+@media (max-width: 767px) {
+  .leading-loose, .leading-\[2\] { line-height: 1.75; }
+  .tracking-wide { letter-spacing: 0; }
+}
+
 @keyframes catWalkX {
   from { transform: translateX(-100px); }
   to   { transform: translateX(calc(100vw + 100px)); }
