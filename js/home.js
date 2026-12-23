@@ -31,14 +31,9 @@ document.getElementById('scroll-btn').addEventListener('click', () => {
   document.getElementById('mission').scrollIntoView({ behavior: 'smooth' });
 });
 
-/* ── シンボル：逆さまから、ふわっと起き上がる（一度だけ） ──
-   JS が動かない場合や、動きを減らす設定の場合は、最初から正しい向きで表示する */
+/* ── シンボル：最初は逆さま。タップするたびに、ひっくり返る ── */
 const symbol = document.getElementById('symbol-mark');
-if (symbol && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  symbol.classList.add('symbol-flip');
-  new IntersectionObserver(([entry], observer) => {
-    if (!entry.isIntersecting) return;
-    symbol.classList.add('upright');
-    observer.disconnect();
-  }, { threshold: 0.9, rootMargin: '0px 0px -15% 0px' }).observe(symbol);
-}
+symbol.addEventListener('click', () => {
+  const upright = symbol.getAttribute('aria-pressed') !== 'true';
+  symbol.setAttribute('aria-pressed', String(upright));
+});
