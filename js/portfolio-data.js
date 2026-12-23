@@ -81,7 +81,10 @@ const graphicItems = [
     desc:     '看板デザイン制作／ディレクション',
     note:     '養老鉄道からも見える、木戸工場にあります！',
     url:      'https://tanaka-kgs.co.jp/',
-    images:   [{ src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' }],
+    images:   [
+      { src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' },
+      { src: 'images/tanaka-kgs-signage-data.webp', alt: '株式会社田中工業所 看板デザインデータ' },
+    ],
   },
   {
     tag:      'Business Card',
