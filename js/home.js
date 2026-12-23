@@ -27,8 +27,12 @@ window.addEventListener('scroll', () => {
 requestAnimationFrame(updateHeroBg);
 
 /* ── スクロールボタン ── */
-document.getElementById('scroll-btn').addEventListener('click', () => {
-  document.getElementById('mission').scrollIntoView({ behavior: 'smooth' });
+/* 「SCROLL」は逆さま。タップすると正しい向きに戻ってから移動し、少し経つとまた逆さまになる */
+const scrollBtn = document.getElementById('scroll-btn');
+scrollBtn.addEventListener('click', () => {
+  scrollBtn.classList.add('upright');
+  setTimeout(() => document.getElementById('mission').scrollIntoView({ behavior: 'smooth' }), 700);
+  setTimeout(() => scrollBtn.classList.remove('upright'), 2500);
 });
 
 /* ── シンボル：最初は逆さま。タップするたびに、ひっくり返る ── */
