@@ -33,6 +33,9 @@ select option { padding: 10px 8px; }
 @media (max-width: 767px) {
   .leading-loose, .leading-\[2\] { line-height: 1.75; }
   .tracking-wide { letter-spacing: 0; }
+  /* 区切りごとの上下の余白と、英字ラベルと本文の間も詰める */
+  main section.py-28, main section.py-24, main section.py-20 { padding-block: 4rem; }
+  main section .grid.gap-16 { gap: 2rem; }
 }
 
 @keyframes catWalkX {
