@@ -104,3 +104,6 @@ desktopQuery.addEventListener('change', e => {
   mobileMenu.classList.add('hidden');
   overlay.style.display = 'none';
 });
+
+// フッターの年号を今の年にする（HTML に書いた年は、JS が動かないときの表示）
+document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
