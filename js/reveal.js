@@ -7,7 +7,7 @@
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.12 });
+  }, { threshold: 0 });
 
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 })();

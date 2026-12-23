@@ -12,7 +12,7 @@
 - **Tailwind CSS v4** — `@tailwindcss/cli` でビルドした `tailwind.css` を各ページが `<link>` で読み込む
   - ソースは `tailwind.input.css`（`@theme` とカスタムクラス）。CDN（`@tailwindcss/browser`）は使わない
   - HTML / JS のクラスを変更したら `npm install && npm run build:css` で `tailwind.css` を再生成してコミットする
-  - `--color-muted: #4f5a7a` / `--color-footer: hsl(233, 16%, 56%)`
+  - `--color-muted: #4f5a7a` / `--color-footer: hsl(233, 16%, 44%)`
 - **Google Apps Script（GAS）** — お問い合わせフォーム（contact.html）。`js/contact.js` が GAS の Web アプリへ POST し、通知メール・自動返信・スプレッドシート記録を行う。GAS のコードは本リポジトリ外（Google 側）にある
 - **Stripe** — Web サービスの決済（審査通過後に有効化予定）
 - フォント: Poppins / Zen Kaku Gothic New / Shippori Mincho（Google Fonts）
