@@ -64,40 +64,32 @@ const webItems = [
 // images[0] がサムネイル。複数枚の場合はライトボックスで全件表示
 const graphicItems = [
   {
-    tag:      'VI',
-    title:    'テックプレッソ株式会社',
-    desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
-    url:      'https://tecpresso.co.jp/',
-    images:   [{ src: 'images/cypherlayer-vi.webp', alt: 'テックプレッソ株式会社 VI' }],
-    contain:  true,
-  },
-  {
-    tag:      'CI',
-    title:    '柳ヶ瀬技研株式会社',
-    desc:     'CIデザイン制作／ディレクション',
-    url:      'https://yanagase.tech/',
-    images:   [{ src: 'images/yanagase-ci.webp', alt: '柳ヶ瀬技研株式会社 CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'VI / CI',
-    title:    '株式会社田中工業所',
-    desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://tanaka-kgs.co.jp/',
-    images:   [{ src: 'images/tanaka-kgs-ci.webp', alt: '株式会社田中工業所 CI' }],
-    contain:  true,
+    tag:      'Pamphlet',
+    title:    'むすび治療院',
+    desc:     '名刺サイズ三つ折りパンフレットデザイン制作／ディレクション',
+    url:      'https://musubi-motosu.com/',
+    images:   [
+      { src: 'images/musubi-pamphlet-01.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（閉じた状態）' },
+      { src: 'images/musubi-pamphlet-02.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット（開いた状態）' },
+      { src: 'images/musubi-pamphlet-03.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット デザインデータ（表）' },
+      { src: 'images/musubi-pamphlet-04.webp', alt: 'むすび治療院 名刺サイズ三つ折りパンフレット デザインデータ（裏）' },
+    ],
   },
   {
     tag:      'Signage',
     title:    '株式会社田中工業所',
-    desc:     '養老鉄道からも見える、木戸工場に設置する看板を制作しました。',
+    desc:     '看板デザイン制作／ディレクション',
+    note:     '養老鉄道からも見える、木戸工場にあります！',
     url:      'https://tanaka-kgs.co.jp/',
-    images:   [{ src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' }],
+    images:   [
+      { src: 'images/tanaka-kgs-signage.webp', alt: '株式会社田中工業所 看板' },
+      { src: 'images/tanaka-kgs-signage-data.webp', alt: '株式会社田中工業所 看板デザインデータ' },
+    ],
   },
   {
     tag:      'Business Card',
     title:    '株式会社田中工業所',
-    desc:     '名刺デザイン制作',
+    desc:     '名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://tanaka-kgs.co.jp/',
     images:   [{ src: 'images/tanaka-kgs-namecard.webp', alt: '株式会社田中工業所 名刺' }],
   },
@@ -107,30 +99,6 @@ const graphicItems = [
     desc:     '変形名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://www.instagram.com/littleflowercoffee/',
     images:   [{ src: 'images/littleflower-namecard.webp', alt: 'リトルフラワーコーヒー 変形名刺' }],
-  },
-  {
-    tag:      'CI / Business Card',
-    title:    '株式会社MEBAE',
-    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://mebae-re.com/',
-    images:   [{ src: 'images/MEBAE_CI-01.webp', alt: '株式会社MEBAE CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'CI / Business Card',
-    title:    'KUMADE株式会社',
-    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
-    url:      'https://kumade-kk.com/',
-    images:   [{ src: 'images/KUMADE_CI-01.webp', alt: 'KUMADE株式会社 CI' }],
-    contain:  true,
-  },
-  {
-    tag:      'VI',
-    title:    'まるまど',
-    desc:     'VIデザイン制作／ディレクション／ブランディング相談',
-    url:      'https://www.instagram.com/marumado_cafe/',
-    images:   [{ src: 'images/marumado-logo-01.webp', alt: 'まるまど ロゴ' }],
-    contain:  true,
   },
   {
     tag:      'Pamphlet / Poster',
@@ -160,24 +128,83 @@ const graphicItems = [
   },
 ];
 
+// ロゴ・CI / VI
+const identityItems = [
+  {
+    tag:      'VI',
+    title:    'テックプレッソ株式会社',
+    desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
+    url:      'https://tecpresso.co.jp/',
+    images:   [{ src: 'images/cypherlayer-vi.webp', alt: 'テックプレッソ株式会社 VI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI',
+    title:    '柳ヶ瀬技研株式会社',
+    desc:     'CIデザイン制作／ディレクション',
+    url:      'https://yanagase.tech/',
+    images:   [{ src: 'images/yanagase-ci.webp', alt: '柳ヶ瀬技研株式会社 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'VI / CI',
+    title:    '株式会社田中工業所',
+    desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://tanaka-kgs.co.jp/',
+    images:   [{ src: 'images/tanaka-kgs-ci.webp', alt: '株式会社田中工業所 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI / Business Card',
+    title:    '株式会社MEBAE',
+    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://mebae-re.com/',
+    images:   [{ src: 'images/MEBAE_CI-01.webp', alt: '株式会社MEBAE CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'CI / Business Card',
+    title:    'KUMADE株式会社',
+    desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
+    url:      'https://kumade-kk.com/',
+    images:   [{ src: 'images/KUMADE_CI-01.webp', alt: 'KUMADE株式会社 CI' }],
+    contain:  true,
+  },
+  {
+    tag:      'VI',
+    title:    'まるまど',
+    desc:     'VIデザイン制作／ディレクション／ブランディング相談',
+    url:      'https://www.instagram.com/marumado_cafe/',
+    images:   [{ src: 'images/marumado-logo-01.webp', alt: 'まるまど ロゴ' }],
+    contain:  true,
+  },
+];
+
+// スマホの2列表示で、言葉の途中で折り返さないように、改行してよい位置を入れる
+// （<wbr> の位置だけで折り返すのは max-md:break-keep を付けた要素）
+const withBreaks = (text) => text
+  .replace(/(／|・|、|）|株式会社|工場に|からも|向け)/g, '$1<wbr>')
+  .replace(/(（|株式会社|デザイン|ディレクション|ブランディング|制作|相談|監修|管理|コーポレート|サイト|パンフレット|ポスター|画像|三つ折り|サービス|専用|マイスター|ジャケット|ポール|ステリ|感染症|モントリート|LP)/g, '<wbr>$1');
+const KEEP = 'max-md:break-keep max-md:[overflow-wrap:anywhere]';
+
 /* ── レンダリング ── */
 
 function renderWebItems(container) {
   webItems.forEach(({ tag, title, desc, url }) => {
     container.insertAdjacentHTML('beforeend', `
       <a href="${url}" target="_blank" rel="noopener"
-         class="group bg-white p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
-        <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
-        <h3 class="text-base font-medium group-hover:text-footer transition-colors">${title}</h3>
-        <p class="text-sm text-muted leading-loose">${desc}</p>
+         class="group bg-white p-4 md:p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
+        <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
+        <h3 class="text-base font-medium group-hover:text-footer transition-colors ${KEEP}">${withBreaks(title)}</h3>
+        <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
         <span class="text-muted group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform mt-auto pt-2"><svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg></span>
       </a>
     `);
   });
 }
 
-function renderGraphicItems(container) {
-  graphicItems.forEach(({ tag, title, desc, url, images, contain }) => {
+function renderImageItems(container, items) {
+  items.forEach(({ tag, title, desc, url, images, contain, note }) => {
     const fit = contain ? 'object-contain p-4' : 'object-cover';
     const thumb = images[0];
     const imagesJson = JSON.stringify(images).replace(/"/g, '&quot;');
@@ -191,11 +218,12 @@ function renderGraphicItems(container) {
           ${multi ? `<span class="absolute bottom-2 right-2 bg-black/50 text-white text-xs px-1.5 py-0.5 tracking-widest">${images.length}</span>` : ''}
         </div>
         <div class="flex flex-col gap-1">
-          <span class="text-xs tracking-[0.2rem] text-muted">${tag}</span>
-          <a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
-            <h3 class="text-sm font-medium">${title}</h3>${extIcon}
-          </a>
-          <p class="text-sm text-muted leading-loose">${desc}</p>
+          <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
+          ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
+            <h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>${extIcon}
+          </a>` : `<h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>`}
+          <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
+          ${note ? `<p class="relative mt-2 rounded-xl bg-gray-100 px-3 py-2 text-xs text-muted leading-relaxed ${KEEP}"><span class="absolute -top-1 left-4 w-2 h-2 rotate-45 bg-gray-100" aria-hidden="true"></span>${withBreaks(note)}</p>` : ''}
         </div>
       </div>
     `);
@@ -206,6 +234,8 @@ function renderGraphicItems(container) {
 document.addEventListener('DOMContentLoaded', () => {
   const webGrid     = document.getElementById('web-grid');
   const graphicGrid = document.getElementById('graphic-grid');
+  const identityGrid = document.getElementById('identity-grid');
   if (webGrid)     renderWebItems(webGrid);
-  if (graphicGrid) renderGraphicItems(graphicGrid);
+  if (graphicGrid)  renderImageItems(graphicGrid, graphicItems);
+  if (identityGrid) renderImageItems(identityGrid, identityItems);
 });

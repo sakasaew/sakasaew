@@ -17,13 +17,16 @@
   ].join(';');
 
   overlay.innerHTML = `
-    <button id="lb-close" aria-label="閉じる" style="position:absolute;top:1rem;right:1.25rem;color:rgba(255,255,255,0.7);font-size:2rem;background:none;border:none;cursor:pointer;line-height:1;">&times;</button>
-    <button id="lb-prev" aria-label="前へ" style="position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:rgba(255,255,255,0.7);font-size:2.5rem;background:none;border:none;cursor:pointer;line-height:1;">&#8249;</button>
-    <div style="max-width:90vw;max-height:90vh;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
-      <img id="lb-img" src="" alt="" style="max-width:90vw;max-height:82vh;object-fit:contain;opacity:0;transform:scale(0.97);transition:opacity 0.25s ease,transform 0.25s ease;" />
-      <span id="lb-counter" style="color:rgba(255,255,255,0.45);font-size:0.7rem;letter-spacing:0.2rem;"></span>
+    <style>@media (max-width:767px){#lb-prev,#lb-next{position:static!important;transform:none!important;flex:none}#lb-img{max-height:calc(100dvh - 11rem)!important}}</style>
+    <button id="lb-close" aria-label="閉じる" style="position:absolute;z-index:2;top:0.75rem;right:0.75rem;width:2.75rem;height:2.75rem;border-radius:50%;color:#fff;font-size:2rem;background:rgba(0,0,0,0.5);border:none;cursor:pointer;line-height:1;">&times;</button>
+    <div style="max-width:90vw;max-height:90vh;max-height:100dvh;display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+      <img id="lb-img" src="" alt="" style="max-width:90vw;max-height:75vh;max-height:calc(100dvh - 9rem);object-fit:contain;opacity:0;transform:scale(0.97);transition:opacity 0.25s ease,transform 0.25s ease;" />
+      <div style="display:flex;align-items:center;justify-content:center;gap:1.5rem;">
+      <button id="lb-prev" aria-label="前へ" style="position:absolute;z-index:2;left:0.5rem;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;border-radius:50%;color:#fff;font-size:2.5rem;background:rgba(0,0,0,0.4);border:none;cursor:pointer;line-height:1;">&#8249;</button>
+        <span id="lb-counter" style="color:rgba(255,255,255,0.45);font-size:0.7rem;letter-spacing:0.2rem;"></span>
+      <button id="lb-next" aria-label="次へ" style="position:absolute;z-index:2;right:0.5rem;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;border-radius:50%;color:#fff;font-size:2.5rem;background:rgba(0,0,0,0.4);border:none;cursor:pointer;line-height:1;">&#8250;</button>
+      </div>
     </div>
-    <button id="lb-next" aria-label="次へ" style="position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:rgba(255,255,255,0.7);font-size:2.5rem;background:none;border:none;cursor:pointer;line-height:1;">&#8250;</button>
   `;
   document.body.appendChild(overlay);
 
