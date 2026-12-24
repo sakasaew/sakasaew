@@ -26,6 +26,7 @@
 | web.html | /web | WEB SERVICE（プラン・料金） |
 | contact.html | /contact | お問い合わせ |
 | tokusho.html | /tokusho | 特定商取引法に基づく表記 |
+| privacy.html | /privacy | プライバシーポリシー |
 
 ## JavaScript
 - `js/nav.js` — ナビゲーション（ハンバーガーメニュー・スクロール挙動）
@@ -42,7 +43,7 @@
 - **担当**: 山村真由
 - **所在地**: 岐阜県安八郡神戸町神戸484番地
 - **問い合わせ**: info@yamamurabook.shop
-- **プライバシーポリシー**: https://www.yamamurabook.shop/privacypolicy
+- **プライバシーポリシー**: `privacy.html`（/privacy）。山村書店のもの（https://www.yamamurabook.shop/privacypolicy）とは別
 
 ## 関連サービス
 - **まなびやさかさま** — https://school.sakasaew.com

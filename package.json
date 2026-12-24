@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "build": "node scripts/build-dist.mjs",
-    "build:css": "tailwindcss --input tailwind.input.css --content './index.html,./about.html,./portfolio.html,./contact.html,./cats.html,./cats1.html,./cats2.html,./tokusho.html,./web.html,./js/*.js' --output tailwind.css --minify",
+    "build:css": "tailwindcss --input tailwind.input.css --content './index.html,./about.html,./portfolio.html,./contact.html,./cats.html,./cats1.html,./cats2.html,./tokusho.html,./privacy.html,./web.html,./js/*.js' --output tailwind.css --minify",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
