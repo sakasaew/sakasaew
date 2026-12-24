@@ -20,6 +20,7 @@
 | web.html | /web | Webサイト制作サービス（プラン・料金） |
 | contact.html | /contact | お問い合わせ |
 | tokusho.html | /tokusho | 特定商取引法に基づく表記 |
+| privacy.html | /privacy | プライバシーポリシー |
 | cats.html / cats1.html / cats2.html | /cats など | ねこたち（一覧と個別ページ） |
 
 ## ファイル構成
@@ -150,6 +151,6 @@ Cloudflare Pages の設定は、ビルドコマンド `npm run build`、出力�
 
 ## ナビゲーション/フッターの同期について
 
-`<header>`〜`</header>` と `<footer>`〜`</footer>` は9つのHTMLファイル（index/about/portfolio/contact/web/tokusho/cats/cats1/cats2）に同一構造がコピーされています（意図的な非DRY構成。理由: file:// での動作保証とSEO/OGPクローラ対応を優先し、ビルド工程やJSでのinclude読み込みを避けているため）。
+`<header>`〜`</header>` と `<footer>`〜`</footer>` は10個のHTMLファイル（index/about/portfolio/contact/web/tokusho/privacy/cats/cats1/cats2）に同一構造がコピーされています（意図的な非DRY構成。理由: file:// での動作保証とSEO/OGPクローラ対応を優先し、ビルド工程やJSでのinclude読み込みを避けているため）。
 
-リンク構成やスタイルを変更する場合は、9ファイルすべてに同じ変更を手作業で反映し、`git diff` で9ファイル分の差分が揃っていることを確認してください。
+リンク構成やスタイルを変更する場合は、10ファイルすべてに同じ変更を手作業で反映し、`git diff` で10ファイル分の差分が揃っていることを確認してください。
