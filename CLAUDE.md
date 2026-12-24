@@ -31,6 +31,7 @@
 ## JavaScript
 - `js/nav.js` — ナビゲーション（ハンバーガーメニュー・スクロール挙動）
 - `js/parallax.js` — ヒーロー画像のパララックス
+- `js/hero.js` — ヒーローの文字の登場（about / portfolio / web / contact）
 - `js/home.js` — トップページ固有のアニメーション
 - `js/reveal.js` — スクロール連動フェードイン（`.reveal`）。index / web / cats 系で共通
 - `js/cat-walk.js` — 猫のイースターエッグ（index / about）。キーフレームは `tailwind.input.css`
