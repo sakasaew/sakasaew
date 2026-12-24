@@ -43,7 +43,7 @@
 - **運営**: 株式会社山村書店（さかさまは一事業部）
 - **担当**: 山村真由
 - **所在地**: 岐阜県安八郡神戸町神戸484番地
-- **問い合わせ**: info@yamamurabook.shop
+- **問い合わせ**: mayu@sakasaew.com
 - **プライバシーポリシー**: `privacy.html`（/privacy）。山村書店のもの（https://www.yamamurabook.shop/privacypolicy）とは別
 
 ## 関連サービス
