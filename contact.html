@@ -144,7 +144,7 @@
           <span class="text-xs tracking-[0.4rem] text-muted">FORM</span>
           <span class="block w-8 h-px bg-footer"></span>
         </div>
-        <div class="md:col-span-9">
+        <div class="md:col-span-9 min-w-0">
 
           <!-- SUCCESS MESSAGE -->
           <div id="form-success" class="hidden flex flex-col gap-4 py-12">
@@ -267,7 +267,7 @@
 
             <!-- Cloudflare Turnstile（ボット対策）。トークンは hidden input「cf-turnstile-response」として自動で送信される
                  data-sitekey は公開してよいサイトキー。シークレットキーは GAS のスクリプトプロパティにのみ保存する（ここには書かない） -->
-            <div class="cf-turnstile" data-sitekey="0x4AAAAAAGM0nCkbvmB-shup" data-language="ja" data-theme="light"></div>
+            <div class="cf-turnstile max-[340px]:-ml-5" data-sitekey="0x4AAAAAAGM0nCkbvmB-shup" data-language="ja" data-theme="light"></div>
 
             <!-- SUBMIT -->
             <div class="pt-4">
