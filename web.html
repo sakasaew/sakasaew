@@ -314,15 +314,15 @@
               </tbody>
             </table>
           </div>
-          <p class="text-xs leading-loose text-muted">※ 「ちょこっと、おまかせ」でデザイン変更・ページ追加をご希望の場合は、別途「つくるだけ」買い切りプランでお見積もりするか、「しっかり、おまかせ」「つくって、おまかせ」の月額プランをご検討ください。<br />※ ドメイン代は、今お使いのドメインの状況や対応内容で変わるため、「内容による」のプランは都度お見積もりします。<br />※ 「つくって、おまかせ」の月額に含まれるドメインは .com・.net・.org です。そのほかをご希望の場合は要相談です。</p>
+          <p class="text-xs leading-loose text-muted">※ 「ちょこっと、おまかせ」でデザイン変更・ページ追加をご希望の場合は、別途「つくるだけ」買い切りプランでお見積もりするか、「しっかり、おまかせ」「つくって、おまかせ」の月額プランをご検討ください。<br />※ ドメイン代が「内容による」のプランは、都度お見積もりします。<br />※ 「つくって、おまかせ」に含まれるドメインは .com・.net・.org です（ほかは要相談）。</p>
           </div>
 
           <!-- プランの説明 -->
           <div class="lg:col-span-5 flex flex-col gap-4">
             <p class="text-xs leading-relaxed text-muted">「＋」は、ひとつ前のプランから増える内容です。</p>
-            <div class="flex-1 bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">今のサイトの更新をしたい</p>
-              <h4 class="text-xl font-mincho tracking-wide">ちょこっと、<span class="inline-block">おまかせ</span></h4>
+              <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">ちょこっと、<span class="inline-block">おまかせ</span></h4>
               <p class="text-sm text-muted">月額 5,000円（税別）</p>
               <ul class="flex flex-col gap-1">
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
@@ -338,25 +338,24 @@
                   <p class="text-sm leading-relaxed text-muted">LINEなどで相談</p>
                 </li>
               </ul>
-              <p class="text-xs leading-loose text-muted">自社サイトを、長く大切に管理。</p>
-              <div class="mt-auto pt-2">
-              <button disabled class="w-full flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-4 py-2.5 text-muted/50 cursor-not-allowed">
-              <span class="whitespace-nowrap">お申し込みは<br class="md:hidden">こちら</span>
+              <div class="pt-2 sm:pt-0 sm:absolute sm:top-6 sm:right-6">
+              <button disabled class="w-full flex items-center justify-between sm:flex-col sm:gap-1 border border-gray-200 text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-4 sm:px-2 py-2.5 sm:py-2 text-muted/50 cursor-not-allowed">
+              <span class="whitespace-nowrap">お申し込み</span>
               <span class="text-[10px] tracking-[0.1rem] bg-gray-100 text-muted/50 px-2 py-1">COMING SOON</span>
             </button>
             <!-- TODO: Stripe審査通過後、上のbuttonを削除して下のaタグのコメントを外す（URLをStripeのPayment Linkに差し替え）
             <a href="https://buy.stripe.com/bJeeVf8187uH6CEgtw57W01" target="_blank" rel="noopener"
-               class="w-full flex items-center justify-between border border-muted text-xs tracking-[0.18rem] px-6 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-              お申し込みはこちら
+               class="w-full flex items-center justify-between sm:gap-2 border border-muted text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-6 sm:px-3 py-2.5 sm:py-2 text-muted hover:bg-muted hover:text-white transition-colors">
+              お申し込み
               <span class="text-[10px]">→</span>
             </a>
             -->
               </div>
             </div>
-            <div class="flex-1 bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">新規で作って、更新もしたい</p>
-              <h4 class="text-xl font-mincho tracking-wide">つくって、<span class="inline-block">おまかせ</span></h4>
-              <p class="text-sm text-muted">月額 10,000円（税別）/ 1年契約</p>
+              <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">つくって、<span class="inline-block">おまかせ</span></h4>
+              <p class="text-sm text-muted">月額 10,000円（税別）/ <span class="inline-block">1年契約・初期費用ゼロ</span></p>
               <ul class="flex flex-col gap-1">
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
@@ -379,24 +378,23 @@
                   <p class="text-sm leading-relaxed text-black font-medium">問題点のヒアリング・整理</p>
                 </li>
               </ul>
-              <p class="text-xs leading-loose text-muted">初期費用ゼロ。作って終わりじゃない、管理・保守からちょっとした修正まで対応。</p>
-              <div class="mt-auto pt-2">
-              <button disabled class="w-full flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-4 py-2.5 text-muted/50 cursor-not-allowed">
-              <span class="whitespace-nowrap">お申し込みは<br class="md:hidden">こちら</span>
+              <div class="pt-2 sm:pt-0 sm:absolute sm:top-6 sm:right-6">
+              <button disabled class="w-full flex items-center justify-between sm:flex-col sm:gap-1 border border-gray-200 text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-4 sm:px-2 py-2.5 sm:py-2 text-muted/50 cursor-not-allowed">
+              <span class="whitespace-nowrap">お申し込み</span>
               <span class="text-[10px] tracking-[0.1rem] bg-gray-100 text-muted/50 px-2 py-1">COMING SOON</span>
             </button>
             <!-- TODO: Stripe審査通過後、上のbuttonを削除して下のaタグのコメントを外す（URLをStripeのPayment Linkに差し替え）
             <a href="https://buy.stripe.com/9B65kFftA02fe561yC57W00" target="_blank" rel="noopener"
-               class="w-full flex items-center justify-between border border-muted text-xs tracking-[0.18rem] px-6 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-              お申し込みはこちら
+               class="w-full flex items-center justify-between sm:gap-2 border border-muted text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-6 sm:px-3 py-2.5 sm:py-2 text-muted hover:bg-muted hover:text-white transition-colors">
+              お申し込み
               <span class="text-[10px]">→</span>
             </a>
             -->
               </div>
             </div>
-            <div class="flex-1 bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">リニューアルも！サイトを育てたい</p>
-              <h4 class="text-xl font-mincho tracking-wide">しっかり、<span class="inline-block">おまかせ</span></h4>
+              <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">しっかり、<span class="inline-block">おまかせ</span></h4>
               <p class="text-sm text-muted">月額 15,000円（税別）/ 先着10件限定</p>
               <ul class="flex flex-col gap-1">
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
@@ -436,16 +434,15 @@
                   <p class="text-sm leading-relaxed text-black font-medium">マーケティングやWeb制作以外の相談</p>
                 </li>
               </ul>
-              <p class="text-xs leading-loose text-muted">なんでも相談できる、まちの<span class="inline-block">Webデザイン担当者。</span></p>
-              <div class="mt-auto pt-2">
-              <button disabled class="w-full flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-4 py-2.5 text-muted/50 cursor-not-allowed">
-              <span class="whitespace-nowrap">お申し込みは<br class="md:hidden">こちら</span>
+              <div class="pt-2 sm:pt-0 sm:absolute sm:top-6 sm:right-6">
+              <button disabled class="w-full flex items-center justify-between sm:flex-col sm:gap-1 border border-gray-200 text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-4 sm:px-2 py-2.5 sm:py-2 text-muted/50 cursor-not-allowed">
+              <span class="whitespace-nowrap">お申し込み</span>
               <span class="text-[10px] tracking-[0.1rem] bg-gray-100 text-muted/50 px-2 py-1">COMING SOON</span>
             </button>
             <!-- TODO: Stripe審査通過後、上のbuttonを削除して下のaタグのコメントを外す（URLをStripeのPayment Linkに差し替え）
             <a href="https://buy.stripe.com/9B6eVf5T0aGT6CEdhk57W02" target="_blank" rel="noopener"
-               class="w-full flex items-center justify-between border border-muted text-xs tracking-[0.18rem] px-6 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-              お申し込みはこちら
+               class="w-full flex items-center justify-between sm:gap-2 border border-muted text-xs tracking-[0.18rem] sm:tracking-[0.1rem] px-6 sm:px-3 py-2.5 sm:py-2 text-muted hover:bg-muted hover:text-white transition-colors">
+              お申し込み
               <span class="text-[10px]">→</span>
             </a>
             -->
@@ -458,13 +455,13 @@
         <div>
           <!-- つくるだけ -->
           <div class="plan-card bg-white border border-gray-200 p-8 flex flex-col gap-6 reveal">
-            <div class="flex flex-col gap-2">
+            <div class="flex flex-col gap-6 md:grid md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8">
+            <div class="flex flex-col gap-2 md:col-start-1 md:row-start-1">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">買い切り</p>
               <h3 class="text-xl font-mincho tracking-wide">つくるだけ</h3>
               <p class="text-sm text-muted">100,000円〜（税別）/ <span class="inline-block">規模・内容によりお見積もり</span></p>
             </div>
-            <div class="flex flex-col gap-6 md:grid md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8">
-              <div>
+              <div class="md:col-start-1 md:row-start-2">
             <ul class="flex flex-col gap-1">
                   <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                     <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
@@ -493,8 +490,8 @@
               </ul>
               </div>
               <!-- 実例サイトプレビュー -->
-              <div class="border border-gray-200 overflow-hidden md:col-start-2 md:row-start-1 md:row-span-2 md:self-start">
-                <div class="relative overflow-hidden aspect-video pointer-events-none bg-white">
+              <div class="border border-gray-200 overflow-hidden flex flex-col md:col-start-2 md:row-start-1 md:row-span-2">
+                <div class="relative overflow-hidden aspect-video md:aspect-auto md:flex-1 pointer-events-none bg-white">
                   <iframe src="https://school.sakasaew.com" title="実例サイト – まなびやさかさま" loading="lazy"
                           class="absolute top-0 left-0 w-[300%] h-[300%] scale-[0.333] origin-top-left border-0"></iframe>
                 </div>
@@ -504,8 +501,8 @@
                   <svg class="w-3 h-3 shrink-0" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg>
                 </a>
               </div>
-              <button disabled class="w-full md:col-start-1 md:row-start-2 md:self-end flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-4 py-2.5 text-muted/50 cursor-not-allowed">
-                <span class="whitespace-nowrap">お申し込みは<br class="md:hidden">こちら</span>
+              <button disabled class="w-full md:w-auto flex items-center justify-between md:flex-col md:gap-1 border border-gray-200 text-xs tracking-[0.18rem] md:tracking-[0.1rem] px-4 md:px-2 py-2.5 md:py-2 text-muted/50 cursor-not-allowed md:col-start-1 md:row-start-1 md:justify-self-end md:self-start">
+                <span class="whitespace-nowrap">お申し込み</span>
                 <span class="text-[10px] tracking-[0.1rem] bg-gray-100 text-muted/50 px-2 py-1">COMING SOON</span>
               </button>
             </div>
