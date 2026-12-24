@@ -28,7 +28,7 @@ form.addEventListener('submit', async (e) => {
   if (form.querySelector('.cf-turnstile')) {
     const token = form.querySelector('[name="cf-turnstile-response"]');
     if (!token || !token.value) {
-      showError('ボット確認が完了していません。少し待ってから、もう一度お試しください。うまく進まない場合は info@yamamurabook.shop まで、メールでご連絡ください。');
+      showError('ボット確認が完了していません。少し待ってから、もう一度お試しください。うまく進まない場合は mayu@sakasaew.com まで、メールでご連絡ください。');
       return;
     }
   }
