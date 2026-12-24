@@ -208,8 +208,9 @@
 
         <div class="grid lg:grid-cols-12 gap-6 mb-4">
           <!-- サブスク比較表 -->
-          <div class="lg:col-span-7 bg-white border border-gray-200 reveal">
-            <table class="w-full h-full table-fixed text-center text-[11px] max-[359px]:text-[10px] sm:text-sm lg:text-[13px] xl:text-sm leading-relaxed text-muted">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+          <div class="bg-white border border-gray-200 reveal">
+            <table class="w-full table-fixed text-center text-[11px] max-[359px]:text-[10px] sm:text-sm lg:text-[13px] xl:text-sm leading-relaxed text-muted">
               <caption class="sr-only">月額3プランに含まれるものの比較</caption>
               <thead>
                 <tr class="border-b border-gray-200">
@@ -313,6 +314,8 @@
               </tbody>
             </table>
           </div>
+          <p class="text-xs leading-loose text-muted">※ 「ちょこっと、おまかせ」でデザイン変更・ページ追加をご希望の場合は、別途「つくるだけ」買い切りプランでお見積もりするか、「しっかり、おまかせ」「つくって、おまかせ」の月額プランをご検討ください。<br />※ ドメイン代は、今お使いのドメインの状況や対応内容で変わるため、「内容による」のプランは都度お見積もりします。<br />※ 「つくって、おまかせ」の月額に含まれるドメインは .com・.net・.org です。そのほかをご希望の場合は要相談です。</p>
+          </div>
 
           <!-- プランの説明 -->
           <div class="lg:col-span-5 flex flex-col gap-4">
@@ -353,11 +356,11 @@
             <div class="flex-1 bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">新規で作って、更新もしたい</p>
               <h4 class="text-xl font-mincho tracking-wide">つくって、<span class="inline-block">おまかせ</span></h4>
-              <p class="text-sm text-muted">月額 10,000円（税別）/ 1年契約・ドメイン込み</p>
+              <p class="text-sm text-muted">月額 10,000円（税別）/ 1年契約</p>
               <ul class="flex flex-col gap-1">
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：1ページ縦スクロール（「つくるだけ」の内容込み）</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：1ページ縦スクロール</p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
@@ -398,7 +401,7 @@
               <ul class="flex flex-col gap-1">
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：10ページまで（超える場合はご相談ください）</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：10ページまで<span class="inline-block">（超過は要相談）</span></p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
@@ -406,7 +409,7 @@
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">デザイン・レイアウト変更、ページ追加、大規模な修正：月1件まで</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">デザイン変更・ページ追加など：<span class="inline-block">月1件まで</span></p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
@@ -426,22 +429,14 @@
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">Googleビジネスプロフィール等の設定・更新代行</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">Google各種の設定・更新代行・<span class="inline-block">使い方レクチャー</span></p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">Google Workspace等の使い方レクチャー</p>
-                </li>
-                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
-                  <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">マーケティングの相談</p>
-                </li>
-                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
-                  <span aria-hidden="true" class="w-3 shrink-0 text-center text-sm leading-relaxed font-medium text-black">＋</span><span class="sr-only">追加：</span>
-                  <p class="text-sm leading-relaxed text-black font-medium">Web制作以外の相談（パソコン・スマホ操作など）</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">マーケティングやWeb制作以外の相談</p>
                 </li>
               </ul>
-              <p class="text-xs leading-loose text-muted">なんでも相談できる、まちのWebデザイン担当者。</p>
+              <p class="text-xs leading-loose text-muted">なんでも相談できる、まちの<span class="inline-block">Webデザイン担当者。</span></p>
               <div class="mt-auto pt-2">
               <button disabled class="w-full flex items-center justify-between border border-gray-200 text-xs tracking-[0.18rem] px-4 py-2.5 text-muted/50 cursor-not-allowed">
               <span class="whitespace-nowrap">お申し込みは<br class="md:hidden">こちら</span>
@@ -458,7 +453,6 @@
             </div>
           </div>
         </div>
-        <p class="text-xs leading-loose text-muted">※ 「ちょこっと、おまかせ」でデザイン変更・ページ追加をご希望の場合は、別途「つくるだけ」買い切りプランでお見積もりするか、「しっかり、おまかせ」「つくって、おまかせ」の月額プランをご検討ください。<br />※ ドメイン代は、今お使いのドメインの状況や対応内容で変わるため、「内容による」のプランは都度お見積もりします。<br />※ 「つくって、おまかせ」の月額に含まれるドメインは .com・.net・.org です。そのほかをご希望の場合は要相談です。</p>
 
         <h3 class="text-base font-mincho tracking-[0.1rem] mt-16 mb-6 reveal">単発・都度お見積もり</h3>
         <div>
@@ -467,7 +461,7 @@
             <div class="flex flex-col gap-2">
               <p class="self-start text-[11px] leading-relaxed border border-muted/40 text-muted px-3 py-0.5">買い切り</p>
               <h3 class="text-xl font-mincho tracking-wide">つくるだけ</h3>
-              <p class="text-sm text-muted">100,000円〜（税別・別途お見積もり）/ ドメイン費用別／公開1ヶ月以降の修正は別途お見積もり</p>
+              <p class="text-sm text-muted">100,000円〜（税別）/ <span class="inline-block">規模・内容によりお見積もり</span></p>
             </div>
             <div class="md:grid md:grid-cols-2 md:gap-8 flex flex-col gap-6">
               <div>
@@ -478,27 +472,19 @@
                   </li>
                   <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                     <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">1ページ縦スクロールサイトの制作・公開</p>
+                    <p class="text-sm leading-relaxed text-muted">1ページ縦スクロールサイトの<span class="inline-block">制作・公開</span></p>
                   </li>
                   <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                     <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">公開後1ヶ月の軽微な修正対応込み</p>
+                    <p class="text-sm leading-relaxed text-muted">公開後1ヶ月の軽微な修正込み（以降は別途お見積もり）</p>
                   </li>
                   <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                     <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">新規サイト制作はもちろん、放置・古くなったサイトのリニューアル・修正も対応（別途お見積もり）</p>
+                    <p class="text-sm leading-relaxed text-muted">問題点のヒアリング・整理</p>
                   </li>
                   <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
                     <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">現状の問題点をヒアリングして整理します</p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">ドメイン代は別途かかります（お客さま名義での取得がおすすめです）</p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">規模・内容により要別途お見積もりいたします</p>
+                    <p class="text-sm leading-relaxed text-muted">ドメイン代は別途（お客さま名義での取得がおすすめです）</p>
                   </li>
               </ul>
               </div>
