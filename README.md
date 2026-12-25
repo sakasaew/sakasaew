@@ -148,9 +148,9 @@ NG:  田中工業所_CI_reg.png
 
 | プラン | 月額（税別） | 支払い画面の請求額（税込） | 支払いリンク |
 |---|---|---|---|
-| ちょこっと、おまかせ | 5,000円 | 5,500円 | https://buy.stripe.com/bJeeVf8187uH6CEgtw57W01 |
-| つくって、おまかせ | 10,000円 | 11,000円 | https://buy.stripe.com/9B65kFftA02fe561yC57W00 |
-| しっかり、おまかせ | 15,000円 | 16,500円 | https://buy.stripe.com/9B6eVf5T0aGT6CEdhk57W02 |
+| ちょこっと、おまかせ | 5,000円 | 5,500円 | https://buy.stripe.com/6oUbJ31CK9CPf9a4KO57W04 |
+| つくって、おまかせ | 10,000円 | 11,000円 | https://buy.stripe.com/dRmfZj1CKg1d6CE4KO57W03 |
+| しっかり、おまかせ | 15,000円 | 16,500円 | https://buy.stripe.com/9B6fZjchobKX4uw1yC57W05 |
 
 プランの内容や金額を変えるときは、`web.html`・`tokusho.html` と、Stripe の商品名・説明文・金額をそろえてください。
 
