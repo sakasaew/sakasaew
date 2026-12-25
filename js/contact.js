@@ -34,10 +34,12 @@ if (selectedPlan) {
   document.getElementById('plan-name').textContent = selectedPlan;
   planField.hidden = false;
   form.elements.category.value = 'お仕事の依頼・相談';
-  document.getElementById('plan-clear').addEventListener('click', () => {
+  /* 取り消しても欄は残し、プラン一覧（web.html#plans）へ戻って選び直せるようにする */
+  document.getElementById('plan-clear').addEventListener('click', (e) => {
     selectedPlan = '';
-    planField.hidden = true;
-    form.elements.name.focus();
+    document.getElementById('plan-name').textContent = '指定なし';
+    e.currentTarget.hidden = true;
+    document.getElementById('plan-change').focus();
   });
 }
 
