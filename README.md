@@ -7,7 +7,7 @@
 - HTML / JavaScript（静的サイト。Cloudflare Pages は `npm run build` で公開するファイルだけを `dist/` にコピーして配信）
 - [Tailwind CSS v4](https://tailwindcss.com/) — `@tailwindcss/cli` でビルドした `tailwind.css` をコミットして配信（CDN は使わない）
 - Google Apps Script（GAS）— お問い合わせフォームの受け口（通知メール・自動返信・スプレッドシート記録）
-- Stripe Payment Link — Web サービスの決済（審査通過後に有効化予定。現在は `COMING SOON`）
+- Stripe Payment Link — Web サービスの決済（月額3プランの申し込みボタンからリンク）
 - Google Fonts — Poppins / Zen Kaku Gothic New / Shippori Mincho
 
 ## ページ構成
@@ -118,6 +118,7 @@ NG:  田中工業所_CI_reg.png
 - `js/contact.js` の `GAS_URL` に、GAS の Web アプリ（`/exec`）の URL を設定しています。
 - フォームの項目は `name` / `email` / `category` / `message` と、スパム対策用の `honeypot` です。
 - 悪用対策として GAS 側で、自動返信は定型文のみ・1時間30件まで（同じアドレスへは10分に1回）、受付は1日100件までに制限しています。上限を超えた送信は破棄され、`RECIPIENT` 宛てにエラーメールが届きます。
+- `web.html` の「相談する」は `contact.html?plan=…` につながります。フォームにプラン名を表示し、種別は「お仕事の依頼・相談」を選んでおきます。プラン名は、送信時に `message` の先頭へ「【ご相談のプラン】…」と付けます（GAS の変更は不要）。プランを増やすときは `js/contact.js` の `PLANS` に足してください。
 - お問い合わせ種別（`<select name="category">`）を変えたときは、GAS の `CATEGORIES` も同じ内容に直してください。ずれた種別は破棄されます。「その他のお問い合わせ」は営業対策のため、フォームと GAS の `CATEGORIES` の両方から削除済みです。
 - 営業・売り込み対策として、次の3つを入れています。
   - フォーム上部の注意書き（人間向け）
@@ -141,7 +142,17 @@ NG:  田中工業所_CI_reg.png
 
 ## Stripe（Webサービスの決済）
 
-`web.html` の申し込みボタンは現在 `COMING SOON`（disabled button）です。審査通過後に、各プランの TODO コメントに従って有効化します。
+`web.html` の月額3プランの申し込みボタンは、Stripe（「さかさま」アカウント）の本番用の支払いリンクにつながっています。プレビュー URL のボタンも同じ本番の画面を開くため、カード情報を入れて申し込むと実際に請求されます。
+
+買い切りの「つくるだけ」は Stripe を使いません。請求書（銀行振込・現金など）か、店頭（PayPay・クレジットカードのタッチ決済）で受け取ります。
+
+| プラン | 月額（税別） | 支払い画面の請求額（税込） | 支払いリンク |
+|---|---|---|---|
+| ちょこっと、おまかせ | 5,000円 | 5,500円 | https://buy.stripe.com/6oUbJ31CK9CPf9a4KO57W04 |
+| つくって、おまかせ | 10,000円 | 11,000円 | https://buy.stripe.com/dRmfZj1CKg1d6CE4KO57W03 |
+| しっかり、おまかせ | 15,000円 | 16,500円 | https://buy.stripe.com/9B6fZjchobKX4uw1yC57W05 |
+
+プランの内容や金額を変えるときは、`web.html`・`tokusho.html` と、Stripe の商品名・説明文・金額をそろえてください。
 
 ## デプロイ
 
