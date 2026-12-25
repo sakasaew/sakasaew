@@ -3,6 +3,7 @@
 @theme {
   --color-muted:  #4f5a7a;
   --color-footer: hsl(233, 16%, 44%);
+  --color-pale:   #f3f2fb; /* 料金表の帯とバッジ用の、ごく明るい薄紫 */
   --font-sans:    "Poppins", "Zen Kaku Gothic New", sans-serif;
   --font-mincho:  "Poppins", "Shippori Mincho", serif;
 }
@@ -49,12 +50,11 @@ select option { padding: 10px 8px; }
 #cat-bob { animation: catBob 0.38s ease-in-out infinite; }
 
 /* 料金の比較表（web.html）。縦線は引かず、横線を1本ずつセルに引く（collapse だと、画面の拡大率によって線の太さが揃わない）。
-   見出しとボタンの行は、カードのタグ（bg-muted/10）と同じ薄い色の帯にし、表は1つにつなげたまま見せる */
+   見出しとボタンの行は、カードのバッジと同じ薄紫（--color-pale）の帯にし、表は1つにつなげたまま見せる */
 .plan-table {
   border-collapse: separate;
   border-spacing: 0;
   background: #fff;
-  --plan-band: color-mix(in srgb, var(--color-muted) 10%, #fff);
 }
 .plan-table tr > * {
   border-bottom: 1px solid var(--color-gray-100);
@@ -73,9 +73,9 @@ select option { padding: 10px 8px; }
 }
 .plan-table .plan-table-heading > *,
 .plan-table .plan-table-cta tr > * {
-  background: var(--plan-band);
+  background: var(--color-pale);
 }
 /* 拡大率125%などで、セルの境目に白い筋が出るのを防ぐ */
 .plan-table .plan-table-cta tr > :not(:last-child) {
-  box-shadow: 1px 0 0 var(--plan-band);
+  box-shadow: 1px 0 0 var(--color-pale);
 }
