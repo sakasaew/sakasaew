@@ -169,6 +169,15 @@
             <!-- honeypot (spam protection) -->
             <input type="text" name="honeypot" class="hidden" tabindex="-1" autocomplete="off" />
 
+            <!-- ご相談のプラン（WEB SERVICE の「相談する」から来たときだけ js/contact.js が表示する） -->
+            <div id="plan-field" class="flex flex-col gap-2" hidden>
+              <span class="text-xs font-medium tracking-[0.2rem]">ご相談のプラン</span>
+              <div class="flex items-center justify-between gap-4 border-b border-gray-300 py-3">
+                <span id="plan-name" class="text-base font-mincho"></span>
+                <button type="button" id="plan-clear" class="shrink-0 text-xs text-muted underline underline-offset-4 hover:text-black transition-colors cursor-pointer">取り消す</button>
+              </div>
+            </div>
+
             <!-- 氏名 -->
             <div class="flex flex-col gap-2">
               <label for="name" class="text-xs font-medium tracking-[0.2rem]">

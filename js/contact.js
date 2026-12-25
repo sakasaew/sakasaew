@@ -18,6 +18,29 @@ const resetTurnstile = () => {
   if (window.turnstile) window.turnstile.reset();
 };
 
+/* WEB SERVICE の「相談する」から来たとき（contact.html?plan=…）は、プラン名を表示し、種別を選んでおく。
+   GAS の CATEGORIES に無い種別は破棄されるため、種別は増やさず、プラン名は本文の先頭に付けて送る */
+const PLANS = {
+  chokotto:    'ちょこっと、おまかせ',
+  tsukutte:    'つくって、おまかせ',
+  shikkari:    'しっかり、おまかせ',
+  tsukurudake: 'つくるだけ',
+};
+const planKey   = new URLSearchParams(location.search).get('plan');
+const planField = document.getElementById('plan-field');
+let selectedPlan = Object.hasOwn(PLANS, planKey) ? PLANS[planKey] : '';
+
+if (selectedPlan) {
+  document.getElementById('plan-name').textContent = selectedPlan;
+  planField.hidden = false;
+  form.elements.category.value = 'お仕事の依頼・相談';
+  document.getElementById('plan-clear').addEventListener('click', () => {
+    selectedPlan = '';
+    planField.hidden = true;
+    form.elements.name.focus();
+  });
+}
+
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (!form.checkValidity()) { form.reportValidity(); return; }
@@ -37,11 +60,14 @@ form.addEventListener('submit', async (e) => {
   submitLabel.textContent = '送信中…';
   errorMsg.classList.add('hidden');
 
+  const data = new FormData(form);
+  if (selectedPlan) data.set('message', `【ご相談のプラン】${selectedPlan}\n\n${data.get('message')}`);
+
   try {
     await fetch(GAS_URL, {
       method: 'POST',
       mode: 'no-cors',
-      body: new URLSearchParams(new FormData(form)),
+      body: new URLSearchParams(data),
     });
     form.classList.add('hidden');
     notice.classList.add('hidden');
