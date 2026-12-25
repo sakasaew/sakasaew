@@ -3,7 +3,7 @@
 @theme {
   --color-muted:  #4f5a7a;
   --color-footer: hsl(233, 16%, 44%);
-  --color-pale:   #f3f2fb; /* 料金表の帯とバッジ用の、ごく明るい薄紫 */
+  --color-pale:   #f3f1f8; /* 料金表の帯とバッジ用の、ごく明るい薄紫 */
   --font-sans:    "Poppins", "Zen Kaku Gothic New", sans-serif;
   --font-mincho:  "Poppins", "Shippori Mincho", serif;
 }
