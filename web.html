@@ -209,11 +209,11 @@
         <div class="grid lg:grid-cols-12 gap-6 mb-4">
           <!-- サブスク比較表 -->
           <div class="lg:col-span-7 flex flex-col gap-4">
-          <div class="lg:flex-1 bg-white border border-gray-200 reveal">
-            <table class="w-full lg:h-full table-fixed text-center text-[11px] max-[359px]:text-[10px] sm:text-sm lg:text-[13px] xl:text-sm leading-relaxed text-muted">
+          <div class="lg:flex-1 reveal">
+            <table class="plan-table w-full lg:h-full table-fixed text-center text-[11px] max-[359px]:text-[10px] sm:text-sm lg:text-[13px] xl:text-sm leading-relaxed text-muted">
               <caption class="sr-only">月額3プランに含まれるものの比較</caption>
               <thead>
-                <tr class="border-b border-gray-200">
+                <tr>
                   <td class="w-[31%] max-[359px]:w-[34%] lg:w-[42%]"></td>
                   <th scope="col" class="py-3 px-1 max-[359px]:px-0 font-mincho font-normal leading-relaxed text-black"><span class="inline-block text-left"><span class="whitespace-nowrap">ちょこっと、</span><br><span class="whitespace-nowrap">おまかせ</span></span></th>
                   <th scope="col" class="py-3 px-1 max-[359px]:px-0 font-mincho font-normal leading-relaxed text-black"><span class="inline-block text-left"><span class="whitespace-nowrap">つくって、</span><br><span class="whitespace-nowrap">おまかせ</span></span></th>
@@ -221,103 +221,109 @@
                 </tr>
               </thead>
               <tbody>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">月額（税別）</th>
                   <td class="py-2.5 px-1">5,000円</td>
                   <td class="py-2.5 px-1">10,000円</td>
                   <td class="py-2.5 px-1">15,000円</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">契約</th>
                   <td class="py-2.5 px-1">月ごと</td>
                   <td class="py-2.5 px-1">1年<br />以降は<span class="inline-block">月ごと</span></td>
                   <td class="py-2.5 px-1">月ごと</td>
                 </tr>
-                <tr class="border-b border-gray-200">
-                  <th scope="colgroup" colspan="4" class="pt-5 pb-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 text-left font-mincho font-normal text-black"><span class="flex items-center gap-2"><span class="block w-4 h-px bg-footer shrink-0"></span>各プラン共通：月々の管理と相談</span></th>
+              </tbody>
+              <tbody>
+                <tr class="plan-table-heading">
+                  <th scope="colgroup" colspan="4" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 text-left font-mincho font-normal text-black"><span class="flex items-center gap-2"><span class="block w-4 h-px bg-footer shrink-0"></span>各プラン共通：月々の管理と相談</span></th>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">ドメイン・<br class="lg:hidden" />SSLの維持</th>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">表示確認</th>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">LINE等で相談</th>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-200">
-                  <th scope="colgroup" colspan="4" class="pt-5 pb-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 text-left font-mincho font-normal text-black"><span class="flex items-center gap-2"><span class="block w-4 h-px bg-footer shrink-0"></span>プランごとの違い</span></th>
+              </tbody>
+              <tbody>
+                <tr class="plan-table-heading">
+                  <th scope="colgroup" colspan="4" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 text-left font-mincho font-normal text-black"><span class="flex items-center gap-2"><span class="block w-4 h-px bg-footer shrink-0"></span>プランごとの違い</span></th>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">サイト制作</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">1ページ</td>
                   <td class="py-2.5 px-1">10ページ<br class="sm:hidden">まで</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">修正作業／月<br /><span class="text-[10px] sm:text-xs">文字・写真の<br class="lg:hidden" />差し替え</span></th>
                   <td class="py-2.5 px-1">2件</td>
                   <td class="py-2.5 px-1">2件</td>
                   <td class="py-2.5 px-1">5件</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">デザイン・<br class="lg:hidden" />レイアウト変更<br />ページ追加<br class="lg:hidden" /><span class="hidden lg:inline">・</span>大規模な修正</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">月1件</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">ドメイン取得</th>
                   <td class="py-2.5 px-1"><span class="inline-block">必要な</span><span class="inline-block">場合は</span><br /><span class="inline-block">お見積もり</span></td>
                   <td class="py-2.5 px-1">込み<br />.com<br class="lg:hidden" /> .net<br class="lg:hidden" /> .org<br class="lg:hidden" /> ※</td>
                   <td class="py-2.5 px-1"><span class="inline-block">必要な</span><span class="inline-block">場合は</span><br /><span class="inline-block">お見積もり</span></td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">問題点の<br class="lg:hidden">ヒアリング</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">ライティング代行<br />言語化サポート</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">Googleビジネス<br class="lg:hidden" />プロフィール等の<br />設定・更新代行</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">Google<br class="lg:hidden" /> Workspace等の<br />使い方レクチャー</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">マーケティング<br class="lg:hidden">の相談</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="border-b border-gray-100 last:border-b-0">
+                <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">Web制作以外の<br class="lg:hidden" />相談<br class="hidden lg:inline" />（PC・<br class="lg:hidden" />スマホ操作など）</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
                   <td class="py-2.5 px-1">○</td>
                 </tr>
-                <tr class="hidden lg:table-row bg-gray-50 border-t border-gray-200">
+              </tbody>
+              <tbody class="plan-table-cta hidden lg:table-row-group">
+                <tr>
                   <th scope="row" class="py-4 pl-4 pr-1 text-left font-normal"><span class="font-mincho text-black">ご相談・お申し込み</span><br /><span class="text-xs">お気軽に<span class="inline-block">お声がけください！</span></span></th>
                   <td class="py-4 px-0">
                     <div class="flex flex-col gap-1.5 w-[4.75rem] xl:w-[5.5rem] mx-auto">
