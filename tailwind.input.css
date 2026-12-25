@@ -56,26 +56,14 @@ select option { padding: 10px 8px; }
   border-spacing: 0;
   background: #fff;
 }
+/* 線はすべて同じ色と太さにする。gray-100 だと、縮小表示で消えて見える */
 .plan-table tr > * {
-  border-bottom: 1px solid var(--color-gray-100);
-}
-.plan-table tbody:nth-last-child(-n+2) tr:last-child > * {
-  border-bottom-color: var(--color-gray-200);
-}
-/* 帯の上下は色の差で区切れるため、線を重ねない */
-.plan-table thead tr > *,
-.plan-table .plan-table-heading > *,
-.plan-table tbody:has(+ tbody > .plan-table-heading) tr:last-child > * {
-  border-bottom: 0;
+  border-bottom: 1px solid var(--color-gray-200);
 }
 .plan-table thead tr > *,
 .plan-table .plan-table-heading > *,
 .plan-table .plan-table-cta tr > * {
   background: var(--color-pale);
-}
-/* ボタンの行は PC だけに出る。出ているときは、その上下の線も外す */
-@media (min-width: 1024px) {
-  .plan-table tbody:nth-last-child(-n+2) tr:last-child > * { border-bottom: 0; }
 }
 /* 拡大率125%などで、セルの境目に白い筋が出るのを防ぐ */
 .plan-table thead tr > :not(:last-child),
