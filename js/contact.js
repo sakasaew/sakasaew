@@ -28,7 +28,7 @@ const PLANS = {
 };
 const planKey   = new URLSearchParams(location.search).get('plan');
 const planField = document.getElementById('plan-field');
-let selectedPlan = Object.hasOwn(PLANS, planKey) ? PLANS[planKey] : '';
+let selectedPlan = Object.prototype.hasOwnProperty.call(PLANS, planKey) ? PLANS[planKey] : '';
 
 if (selectedPlan) {
   document.getElementById('plan-name').textContent = selectedPlan;
