@@ -264,7 +264,7 @@
                 <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">サイト制作</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
-                  <td class="py-2.5 px-1">1ページ</td>
+                  <td class="py-2.5 px-1">1ページ<br /><a href="#example" aria-label="1ページのイメージを見る" class="text-[10px] sm:text-xs underline underline-offset-2 whitespace-nowrap hover:text-black">イメージ↓</a></td>
                   <td class="py-2.5 px-1">10ページ<br class="sm:hidden">まで</td>
                 </tr>
                 <tr>
@@ -493,59 +493,65 @@
           <h3 class="text-base font-mincho tracking-[0.1rem]">単発・都度お見積もり</h3>
           <p class="text-xs leading-loose text-muted">※ オフライン媒体も承ります。</p>
         </div>
-        <div>
-          <!-- つくるだけ -->
-          <div class="plan-card bg-white border border-gray-200 p-8 flex flex-col gap-6 reveal">
-            <div class="flex flex-col gap-6 md:grid md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8">
-            <div class="flex flex-col gap-2 md:col-start-1 md:row-start-1">
-              <p class="self-start text-[11px] leading-relaxed rounded-full bg-pale text-muted px-3 py-0.5">買い切り</p>
-              <h3 class="text-xl font-mincho tracking-wide">つくるだけ</h3>
-              <p class="text-sm text-muted">100,000円〜（税別）/ <span class="inline-block">規模・内容によりお見積もり</span></p>
+        <div class="grid lg:grid-cols-12 gap-6">
+          <!-- 実例サイトプレビュー -->
+          <div id="example" class="lg:col-span-7 scroll-mt-24 flex flex-col gap-4 border border-gray-200 bg-white p-4 sm:p-6 reveal">
+            <div class="flex flex-col gap-1">
+              <h4 class="text-lg font-mincho tracking-wide">1ページって、<span class="inline-block">こんなイメージ</span></h4>
+              <p class="text-sm leading-relaxed text-muted">しっかり作れば、1ページでもホームページらしくなります！<span class="inline-block">このページくらいの長さで作れます。</span></p>
+              <p class="text-xs leading-relaxed text-muted">「つくって、おまかせ」「つくるだけ」の参考にどうぞ。<span class="inline-block">枠の中はスクロールできます ↓</span></p>
             </div>
-              <div class="md:col-start-1 md:row-start-2">
-            <ul class="flex flex-col gap-1">
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">1ページ縦スクロールサイトの<span class="inline-block">制作・公開</span></p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">既存サイトの<span class="inline-block">リニューアル・修正も対応</span></p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">公開後1ヶ月の軽微な修正込み<span class="inline-block">（以降は別途お見積もり）</span><span class="block text-xs">公開後の更新は、月額プランとの<span class="inline-block">組み合わせがおすすめです</span></span></p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">制作・改修前の<span class="inline-block">ヒアリング</span><span class="block text-xs font-normal text-muted">新規制作や大きな改修のときに、<span class="inline-block">構成もご提案</span></span></p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">ドメイン取得：必要な場合は<span class="inline-block">お見積もり</span></p>
-                  </li>
-                  <li class="flex items-start gap-3 py-1.5 border-b border-gray-100">
-                    <span class="block w-1 h-1 rounded-full bg-footer shrink-0 mt-2"></span>
-                    <p class="text-sm leading-relaxed text-muted">お支払いは、請求書<span class="inline-block">（お振り込み・現金など）</span><span class="block text-xs">店頭にて PayPayや<span class="inline-block">クレジットカード（タッチ決済）も</span><span class="inline-block">ご使用いただけます</span></span></p>
-                  </li>
-              </ul>
+            <div class="border border-gray-200 overflow-hidden flex flex-col lg:flex-1">
+              <div class="relative overflow-hidden h-[26rem] lg:h-auto lg:min-h-[28rem] lg:flex-1 bg-white">
+                <iframe src="https://school.sakasaew.com" title="実例サイト – まなびやさかさま" loading="lazy"
+                        class="absolute top-0 left-0 w-full h-full sm:w-[200%] sm:h-[200%] sm:scale-50 origin-top-left border-0"></iframe>
               </div>
-              <!-- 実例サイトプレビュー -->
-              <div class="border border-gray-200 overflow-hidden flex flex-col md:col-start-2 md:row-start-1 md:row-span-2">
-                <div class="relative overflow-hidden aspect-video md:aspect-auto md:flex-1 pointer-events-none bg-white">
-                  <iframe src="https://school.sakasaew.com" title="実例サイト – まなびやさかさま" loading="lazy"
-                          class="absolute top-0 left-0 w-[300%] h-[300%] scale-[0.333] origin-top-left border-0"></iframe>
-                </div>
-                <a href="https://school.sakasaew.com" target="_blank" rel="noopener"
-                   class="flex items-center justify-between bg-gray-50 border-t border-gray-200 px-4 py-2 text-xs tracking-[0.15rem] text-muted hover:text-black transition-colors">
-                  <span>実例イメージ ─ school.sakasaew.com</span>
-                  <svg class="w-3 h-3 shrink-0" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg>
+              <a href="https://school.sakasaew.com" target="_blank" rel="noopener"
+                 class="flex items-center justify-between bg-gray-50 border-t border-gray-200 px-4 py-2 text-xs tracking-[0.15rem] text-muted hover:text-black transition-colors">
+                <span>実例イメージ ─ school.sakasaew.com</span>
+                <svg class="w-3 h-3 shrink-0" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- つくるだけ -->
+          <div class="lg:col-span-5 flex flex-col">
+            <div class="plan-card relative bg-white border border-gray-200 p-6 flex flex-col gap-2 lg:flex-1 reveal">
+              <p class="self-start text-[11px] leading-relaxed rounded-full bg-pale text-muted px-3 py-0.5">買い切り</p>
+              <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">つくるだけ</h4>
+              <p class="text-sm text-muted">100,000円〜（税別）/ <span class="inline-block">規模・内容によりお見積もり</span></p>
+              <ul class="flex flex-col gap-1">
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">1ページ縦スクロールサイトの<span class="inline-block">制作・公開</span></p>
+                </li>
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">既存サイトの<span class="inline-block">リニューアル・修正も対応</span></p>
+                </li>
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">公開後1ヶ月の軽微な修正込み<span class="inline-block">（以降は別途お見積もり）</span><span class="block text-xs">公開後の更新は、月額プランとの<span class="inline-block">組み合わせがおすすめです</span></span></p>
+                </li>
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">制作・改修前の<span class="inline-block">ヒアリング</span><span class="block text-xs font-normal text-muted">新規制作や大きな改修のときに、<span class="inline-block">構成もご提案</span></span></p>
+                </li>
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">ドメイン取得：必要な場合は<span class="inline-block">お見積もり</span></p>
+                </li>
+                <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
+                  <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
+                  <p class="text-sm leading-relaxed text-muted">お支払いは、請求書<span class="inline-block">（お振り込み・現金など）</span><span class="block text-xs">店頭にて PayPayや<span class="inline-block">クレジットカード（タッチ決済）も</span><span class="inline-block">ご使用いただけます</span></span></p>
+                </li>
+              </ul>
+              <div class="mt-auto pt-4 flex gap-2">
+                <a href="contact.html?plan=tsukurudake" class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                  <span class="whitespace-nowrap">相談する</span>
+                  <span class="text-[10px]">→</span>
                 </a>
               </div>
-              <a href="contact.html?plan=tsukurudake" class="w-full md:w-auto flex items-center justify-between md:gap-2 border border-muted text-xs tracking-[0.18rem] md:tracking-[0.1rem] px-4 md:px-4 py-2.5 md:py-2 text-muted hover:bg-muted hover:text-white transition-colors md:col-start-1 md:row-start-1 md:justify-self-end md:self-start">
-                <span class="whitespace-nowrap">相談する</span>
-                <span class="text-[10px]">→</span>
-              </a>
             </div>
           </div>
         </div>
