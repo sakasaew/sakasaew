@@ -58,7 +58,7 @@ select option { padding: 10px 8px; }
 }
 /* 線はすべて同じ色と太さにする。gray-100 だと、縮小表示で消えて見える。
    各行の上側に引く。下側に引くと、後から描かれる次の行の背景が線に重なり、隠れることがある */
-.plan-table tbody tr > * {
+.plan-table tr > * {
   border-top: 1px solid var(--color-gray-200);
 }
 .plan-table {
