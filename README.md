@@ -7,7 +7,7 @@
 - HTML / JavaScript（静的サイト。Cloudflare Pages は `npm run build` で公開するファイルだけを `dist/` にコピーして配信）
 - [Tailwind CSS v4](https://tailwindcss.com/) — `@tailwindcss/cli` でビルドした `tailwind.css` をコミットして配信（CDN は使わない）
 - Google Apps Script（GAS）— お問い合わせフォームの受け口（通知メール・自動返信・スプレッドシート記録）
-- Stripe Payment Link — Web サービスの決済（審査通過後に有効化予定。現在は `COMING SOON`）
+- Stripe Payment Link — Web サービスの決済（月額3プランの申し込みボタンからリンク）
 - Google Fonts — Poppins / Zen Kaku Gothic New / Shippori Mincho
 
 ## ページ構成
@@ -141,7 +141,15 @@ NG:  田中工業所_CI_reg.png
 
 ## Stripe（Webサービスの決済）
 
-`web.html` の申し込みボタンは現在 `COMING SOON`（disabled button）です。審査通過後に、各プランの TODO コメントに従って有効化します。
+`web.html` の月額3プランの申し込みボタンは、Stripe（「さかさま」アカウント）の本番用の支払いリンクにつながっています。プレビュー URL のボタンも同じ本番の画面を開くため、カード情報を入れて申し込むと実際に請求されます。
+
+| プラン | 月額（税別） | 支払い画面の請求額（税込） | 支払いリンク |
+|---|---|---|---|
+| ちょこっと、おまかせ | 5,000円 | 5,500円 | https://buy.stripe.com/bJeeVf8187uH6CEgtw57W01 |
+| つくって、おまかせ | 10,000円 | 11,000円 | https://buy.stripe.com/9B65kFftA02fe561yC57W00 |
+| しっかり、おまかせ | 15,000円 | 16,500円 | https://buy.stripe.com/9B6eVf5T0aGT6CEdhk57W02 |
+
+プランの内容や金額を変えるときは、`web.html`・`tokusho.html` と、Stripe の商品名・説明文・金額をそろえてください。
 
 ## デプロイ
 
