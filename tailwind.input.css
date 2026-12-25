@@ -50,7 +50,7 @@ select option { padding: 10px 8px; }
 #cat-bob { animation: catBob 0.38s ease-in-out infinite; }
 
 /* 料金の比較表（web.html）。縦線は引かず、横線を1本ずつセルに引く（collapse だと、画面の拡大率によって線の太さが揃わない）。
-   見出しとボタンの行は、カードのバッジと同じ薄紫（--color-pale）の帯にし、表は1つにつなげたまま見せる */
+   プラン名・見出し・ボタンの行は、カードのバッジと同じ薄紫（--color-pale）の帯にし、表は1つにつなげたまま見せる */
 .plan-table {
   border-collapse: separate;
   border-spacing: 0;
@@ -59,23 +59,26 @@ select option { padding: 10px 8px; }
 .plan-table tr > * {
   border-bottom: 1px solid var(--color-gray-100);
 }
-.plan-table thead tr > * {
-  border-top: 1px solid var(--color-gray-200);
-}
-.plan-table thead tr > *,
 .plan-table tbody:nth-last-child(-n+2) tr:last-child > * {
   border-bottom-color: var(--color-gray-200);
 }
 /* 帯の上下は色の差で区切れるため、線を重ねない */
+.plan-table thead tr > *,
 .plan-table .plan-table-heading > *,
 .plan-table tbody:has(+ tbody > .plan-table-heading) tr:last-child > * {
   border-bottom: 0;
 }
+.plan-table thead tr > *,
 .plan-table .plan-table-heading > *,
 .plan-table .plan-table-cta tr > * {
   background: var(--color-pale);
 }
+/* ボタンの行は PC だけに出る。出ているときは、その上下の線も外す */
+@media (min-width: 1024px) {
+  .plan-table tbody:nth-last-child(-n+2) tr:last-child > * { border-bottom: 0; }
+}
 /* 拡大率125%などで、セルの境目に白い筋が出るのを防ぐ */
+.plan-table thead tr > :not(:last-child),
 .plan-table .plan-table-cta tr > :not(:last-child) {
   box-shadow: 1px 0 0 var(--color-pale);
 }
