@@ -150,7 +150,7 @@
              alt="Webサイト制作サービス" fetchpriority="high"
              class="hero-parallax absolute top-1/2 left-0 w-full h-[150%] object-cover object-center will-change-transform"
              style="filter: saturate(0.08)" />
-        <div class="absolute inset-0 bg-black/55"></div>
+        <div class="absolute inset-0 bg-overlay/55"></div>
       </div>
       <div class="relative max-w-6xl mx-auto px-8 text-center">
         <h1 class="hero-line text-3xl md:text-5xl font-mincho text-white tracking-wide mb-4">つくる</h1>
@@ -262,10 +262,10 @@
                   <th scope="colgroup" colspan="4" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 text-left font-mincho font-normal text-black"><span class="flex items-center gap-2"><span class="block w-4 h-px bg-footer shrink-0"></span>プランごとの違い</span></th>
                 </tr>
                 <tr>
-                  <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">サイト制作</th>
+                  <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">サイトの<br class="sm:hidden" />新規制作</th>
                   <td class="py-2.5 px-1"><span class="text-footer/40">―</span></td>
-                  <td class="py-2.5 px-1">1ページ<br /><a href="#example" aria-label="1ページのイメージを見る" class="text-[10px] sm:text-xs underline underline-offset-2 whitespace-nowrap hover:text-black">イメージ↓</a></td>
-                  <td class="py-2.5 px-1">10ページ<br class="sm:hidden">まで</td>
+                  <td class="py-2.5 px-1">1ページ<br /><a href="#example" aria-label="1ページのイメージを見る" class="inline-flex items-center justify-center gap-1 mt-1 rounded-full bg-white border border-muted text-[10px] sm:text-[11px] leading-relaxed px-1.5 max-[359px]:px-0.5 max-[359px]:gap-0 sm:px-2.5 py-0.5 whitespace-nowrap hover:opacity-60 transition-opacity">イメージ<span aria-hidden="true">↓</span></a></td>
+                  <td class="py-2.5 px-1">10ページ<br class="sm:hidden">まで<span class="block text-[10px] sm:text-xs"><span class="inline-block">トップ1＋</span><span class="inline-block">下層9</span></span></td>
                 </tr>
                 <tr>
                   <th scope="row" class="py-2.5 pl-2 max-[359px]:pl-1.5 sm:pl-4 pr-1 max-[359px]:pr-0 text-left font-normal">修正作業／月<br /><span class="text-[10px] sm:text-xs">文字・写真の<br class="lg:hidden" />差し替え</span></th>
@@ -327,30 +327,30 @@
                   <th scope="row" class="py-4 pl-4 pr-1 text-left font-normal"><span class="font-mincho text-black">ご相談・お申し込み</span><br /><span class="text-xs">お気軽に<span class="inline-block">お声がけください！</span></span></th>
                   <td class="py-4 px-0">
                     <div class="flex flex-col gap-1.5 w-[4.75rem] xl:w-[5.5rem] mx-auto">
-                      <a href="contact.html?plan=chokotto" aria-label="ちょこっと、おまかせを相談する" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="contact.html?plan=chokotto" aria-label="ちょこっと、おまかせを相談する" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">相談する</span>
                       </a>
-                      <a href="https://buy.stripe.com/6oUbJ31CK9CPf9a4KO57W04" target="_blank" rel="noopener" aria-label="ちょこっと、おまかせに申し込む" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="https://buy.stripe.com/6oUbJ31CK9CPf9a4KO57W04" target="_blank" rel="noopener" aria-label="ちょこっと、おまかせに申し込む（決済）" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">申し込む</span>
                       </a>
                     </div>
                   </td>
                   <td class="py-4 px-0">
                     <div class="flex flex-col gap-1.5 w-[4.75rem] xl:w-[5.5rem] mx-auto">
-                      <a href="contact.html?plan=tsukutte" aria-label="つくって、おまかせを相談する" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="contact.html?plan=tsukutte" aria-label="つくって、おまかせを相談する" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">相談する</span>
                       </a>
-                      <a href="https://buy.stripe.com/dRmfZj1CKg1d6CE4KO57W03" target="_blank" rel="noopener" aria-label="つくって、おまかせに申し込む" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="https://buy.stripe.com/dRmfZj1CKg1d6CE4KO57W03" target="_blank" rel="noopener" aria-label="つくって、おまかせに申し込む（決済）" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">申し込む</span>
                       </a>
                     </div>
                   </td>
                   <td class="py-4 px-0">
                     <div class="flex flex-col gap-1.5 w-[4.75rem] xl:w-[5.5rem] mx-auto">
-                      <a href="contact.html?plan=shikkari" aria-label="しっかり、おまかせを相談する" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="contact.html?plan=shikkari" aria-label="しっかり、おまかせを相談する" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">相談する</span>
                       </a>
-                      <a href="https://buy.stripe.com/9B6fZjchobKX4uw1yC57W05" target="_blank" rel="noopener" aria-label="しっかり、おまかせに申し込む" class="flex items-center justify-center bg-white border border-muted text-[11px] tracking-[0.05rem] px-2 py-1.5 text-muted hover:bg-muted hover:text-white transition-colors">
+                      <a href="https://buy.stripe.com/9B6fZjchobKX4uw1yC57W05" target="_blank" rel="noopener" aria-label="しっかり、おまかせに申し込む（決済）" class="flex items-center justify-center bg-white border border-black text-[11px] tracking-[0.05rem] px-2 py-1.5 text-black hover:bg-black hover:text-white transition-colors">
                         <span class="whitespace-nowrap">申し込む</span>
                       </a>
                     </div>
@@ -382,14 +382,14 @@
                   <p class="text-sm leading-relaxed text-muted">ドメイン取得：必要な場合は<span class="inline-block">お見積もり</span><span class="block text-xs font-normal text-muted">ご使用中のドメインがある場合は、<span class="inline-block">お客さま管理のまま維持を確認</span></span></p>
                 </li>
               </ul>
-              <div class="mt-auto pt-4 flex gap-2">
-                <a href="contact.html?plan=chokotto" class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
+              <div class="mt-auto pt-4 flex max-sm:flex-col gap-2">
+                <a href="contact.html?plan=chokotto" class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
                   <span class="whitespace-nowrap">相談する</span>
                   <span class="text-[10px]">→</span>
                 </a>
                 <a href="https://buy.stripe.com/6oUbJ31CK9CPf9a4KO57W04" target="_blank" rel="noopener"
-                   class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-                  <span class="whitespace-nowrap">申し込む</span>
+                   class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
+                  <span class="whitespace-nowrap">申し込む（決済）</span>
                   <span class="text-[10px]">→</span>
                 </a>
               </div>
@@ -405,7 +405,7 @@
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-black mt-2"></span></span>
-                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：1ページ縦スクロール</p>
+                  <p class="text-sm leading-relaxed text-black font-medium">サイトの新規制作：<span class="inline-block">1ページ縦スクロール</span></p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-footer mt-2"></span></span>
@@ -420,14 +420,14 @@
                   <p class="text-sm leading-relaxed text-black font-medium">制作・改修前の<span class="inline-block">ヒアリング</span><span class="block text-xs font-normal text-muted">新規制作や大きな改修のときに、<span class="inline-block">構成もご提案</span></span></p>
                 </li>
               </ul>
-              <div class="mt-auto pt-4 flex gap-2">
-                <a href="contact.html?plan=tsukutte" class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
+              <div class="mt-auto pt-4 flex max-sm:flex-col gap-2">
+                <a href="contact.html?plan=tsukutte" class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
                   <span class="whitespace-nowrap">相談する</span>
                   <span class="text-[10px]">→</span>
                 </a>
                 <a href="https://buy.stripe.com/dRmfZj1CKg1d6CE4KO57W03" target="_blank" rel="noopener"
-                   class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-                  <span class="whitespace-nowrap">申し込む</span>
+                   class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
+                  <span class="whitespace-nowrap">申し込む（決済）</span>
                   <span class="text-[10px]">→</span>
                 </a>
               </div>
@@ -443,7 +443,7 @@
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-black mt-2"></span></span>
-                  <p class="text-sm leading-relaxed text-black font-medium">サイト制作：10ページまで<span class="inline-block">（超過は要相談）</span></p>
+                  <p class="text-sm leading-relaxed text-black font-medium">サイトの新規制作：<span class="inline-block">10ページまで</span><span class="inline-block">（超過は要相談）</span><span class="block text-xs font-normal text-muted">トップ1ページ＋<span class="inline-block">下層9ページまで</span><span class="inline-block">（会社案内・お問い合わせなど）</span></span></p>
                 </li>
                 <li class="flex items-start gap-2 py-1.5 border-b border-gray-100">
                   <span class="w-3 shrink-0 flex justify-center"><span class="block w-1 h-1 rounded-full bg-black mt-2"></span></span>
@@ -474,14 +474,14 @@
                   <p class="text-sm leading-relaxed text-black font-medium">マーケティングやWeb制作以外の相談</p>
                 </li>
               </ul>
-              <div class="mt-auto pt-4 flex gap-2">
-                <a href="contact.html?plan=shikkari" class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
+              <div class="mt-auto pt-4 flex max-sm:flex-col gap-2">
+                <a href="contact.html?plan=shikkari" class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
                   <span class="whitespace-nowrap">相談する</span>
                   <span class="text-[10px]">→</span>
                 </a>
                 <a href="https://buy.stripe.com/9B6fZjchobKX4uw1yC57W05" target="_blank" rel="noopener"
-                   class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
-                  <span class="whitespace-nowrap">申し込む</span>
+                   class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
+                  <span class="whitespace-nowrap">申し込む（決済）</span>
                   <span class="text-[10px]">→</span>
                 </a>
               </div>
@@ -494,15 +494,16 @@
           <div id="example" class="lg:col-span-7 scroll-mt-24 flex flex-col gap-6">
             <div class="flex flex-col gap-2 reveal">
               <h3 class="text-base font-mincho tracking-[0.1rem]">1ページ（LP）の<span class="inline-block">仕上がりイメージ</span></h3>
-              <p class="text-xs leading-loose text-muted">上部のメニューから各セクションへ移動する<span class="inline-block">作りを想定しています。</span><span class="inline-block">※ 枠の中はスクロールできます。</span></p>
+              <p class="text-xs leading-loose text-muted">上部のメニューから各セクションへ移動する<span class="inline-block">作りを想定しています。</span><span class="block">※ 枠の中はスクロールできます。</span></p>
             </div>
-            <div class="border border-gray-200 overflow-hidden flex flex-col lg:flex-1 reveal">
-              <div class="relative overflow-hidden h-[26rem] lg:h-auto lg:min-h-[28rem] lg:flex-1 bg-white">
+            <div class="flex flex-col sm:w-[82%] reveal">
+              <div class="relative overflow-hidden w-[52vw] min-w-[13rem] mx-auto aspect-[9/18] rounded-[1.75rem] border-[6px] border-gray-800 sm:w-auto sm:min-w-0 sm:mx-3 sm:aspect-[16/10] sm:rounded-t-xl sm:rounded-b-none sm:border-[8px] bg-white">
                 <iframe src="https://school.sakasaew.com" title="実例サイト – まなびやさかさま" loading="lazy"
-                        class="absolute top-0 left-0 w-[133.334%] h-[133.334%] scale-75 sm:w-[200%] sm:h-[200%] sm:scale-50 origin-top-left border-0"></iframe>
+                        class="absolute top-0 left-0 w-[200%] h-[200%] scale-50 sm:w-[250%] sm:h-[250%] sm:scale-40 lg:w-[300%] lg:h-[300%] lg:scale-[0.333334] xl:w-[250%] xl:h-[250%] xl:scale-40 origin-top-left border-0"></iframe>
               </div>
+              <div class="hidden sm:block h-3 rounded-b-xl bg-gray-300" aria-hidden="true"></div>
               <a href="https://school.sakasaew.com" target="_blank" rel="noopener"
-                 class="flex items-center justify-between bg-gray-50 border-t border-gray-200 px-4 py-2 text-xs tracking-[0.15rem] text-muted hover:text-black transition-colors">
+                 class="flex items-center justify-between bg-gray-50 border border-gray-200 mt-4 px-4 py-2 text-xs tracking-[0.15rem] text-muted hover:text-black transition-colors">
                 <span>実例イメージ ─ school.sakasaew.com</span>
                 <svg class="w-3 h-3 shrink-0" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg>
               </a>
@@ -545,8 +546,8 @@
                   <p class="text-sm leading-relaxed text-muted">お支払いは、請求書<span class="inline-block">（お振り込み・現金など）</span><span class="block text-xs">店頭にて PayPayや<span class="inline-block">クレジットカード（タッチ決済）も</span><span class="inline-block">ご使用いただけます</span></span></p>
                 </li>
               </ul>
-              <div class="mt-auto pt-4 flex gap-2">
-                <a href="contact.html?plan=tsukurudake" class="flex-1 flex items-center justify-between border border-muted text-xs tracking-[0.1rem] px-4 py-2.5 text-muted hover:bg-muted hover:text-white transition-colors">
+              <div class="mt-auto pt-4 flex max-sm:flex-col gap-2">
+                <a href="contact.html?plan=tsukurudake" class="flex-1 max-sm:flex-none flex items-center justify-between border border-black text-xs tracking-[0.1rem] px-4 py-2.5 text-black hover:bg-black hover:text-white transition-colors">
                   <span class="whitespace-nowrap">相談する</span>
                   <span class="text-[10px]">→</span>
                 </a>
@@ -687,7 +688,7 @@
   <footer class="bg-footer text-white py-12">
     <div class="max-w-6xl mx-auto px-8 flex flex-col items-center gap-8">
       <img src="images/VI_logo-04-2.svg" width="70" height="60"
-           alt="さかさま" class="h-8 w-auto invert opacity-80" />
+           alt="さかさま" class="h-8 w-auto brightness-0 invert opacity-80" />
       <div class="w-full flex flex-col lg:flex-row items-center lg:items-baseline justify-between gap-6">
         <ul class="flex flex-wrap justify-center gap-x-4 gap-y-2 md:flex-nowrap md:justify-start md:gap-6 text-xs tracking-[0.15rem] md:tracking-[0.2rem] text-white/90">
           <li><a href="index.html"     class="hover:text-white transition-colors">HOME</a></li>

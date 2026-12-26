@@ -62,8 +62,11 @@ npm run build:css
 
 | 変数 | 値 | 使用クラス例 |
 |---|---|---|
+| `--color-black` | `#262433`（見出し・枠線・ロゴ共通の黒） | `text-black` / `border-black` |
+| `--color-overlay` | `#000`（写真に重ねる暗幕だけに使う） | `bg-overlay/55` |
 | `--color-muted` | `#4f5a7a` | `text-muted` |
-| `--color-footer` | `hsl(233, 16%, 56%)` | `bg-footer` |
+| `--color-footer` | `hsl(233, 16%, 44%)` | `bg-footer` |
+| `--color-pale` | `#f3f1f8` | `bg-pale` |
 | `--font-sans` | Poppins / Zen Kaku Gothic New | `font-sans` |
 | `--font-mincho` | Poppins / Shippori Mincho | `font-mincho` |
 

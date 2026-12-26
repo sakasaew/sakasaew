@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --color-black:  #262433; /* 見出し・枠線・ロゴの黒。真っ黒ではなく、青紫に寄せた濃いグレー */
+  --color-overlay: #000;   /* 写真に重ねる暗幕。文字の読みやすさのため真っ黒のまま */
   --color-muted:  #4f5a7a;
   --color-footer: hsl(233, 16%, 44%);
   --color-pale:   #f3f1f8; /* 料金表の帯とバッジ用の、ごく明るい薄紫 */

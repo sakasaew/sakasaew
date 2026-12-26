@@ -1,7 +1,8 @@
 // Cloudflare Pages で配信するファイルだけを dist/ にコピーする（npm run build）。
 // 除外リストに当たらないものは、すべて配信する。新しいページや画像は、追加の作業なしで載る。
 // 配信したくないファイルやフォルダを足したときは、EXCLUDE に追加する。
-import { cpSync, rmSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { cpSync, rmSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 const OUT = 'dist';
@@ -42,4 +43,14 @@ for (const name of readdirSync('.')) {
     },
   });
 }
+// ブラウザに残った古い CSS が使われないように、読み込み先に中身から作った版番号を付ける。
+// CSS の中身が変わったときだけ番号が変わる（手で上げる作業はない）。
+const version = createHash('sha256').update(readFileSync(join(OUT, 'tailwind.css'))).digest('hex').slice(0, 8);
+for (const name of readdirSync(OUT)) {
+  if (!name.endsWith('.html')) continue;
+  const path = join(OUT, name);
+  const html = readFileSync(path, 'utf8');
+  writeFileSync(path, html.replaceAll('href="tailwind.css"', `href="tailwind.css?v=${version}"`));
+}
+
 console.log(`${OUT}/ に ${files} ファイルをコピーしました`);
