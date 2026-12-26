@@ -215,7 +215,7 @@ function renderImageItems(container, items) {
         <div class="group relative bg-gray-50 aspect-square overflow-hidden cursor-pointer" onclick="openLightbox(JSON.parse(this.dataset.images), 0)" data-images="${imagesJson}">
           <img loading="lazy" decoding="async" src="${thumb.src}" alt="${thumb.alt}"
                class="w-full h-full ${fit} group-hover:scale-105 transition-transform" />
-          ${multi ? `<span class="absolute bottom-2 right-2 bg-black/50 text-white text-xs px-1.5 py-0.5 tracking-widest">${images.length}</span>` : ''}
+          ${multi ? `<span class="absolute bottom-2 right-2 bg-overlay/50 text-white text-xs px-1.5 py-0.5 tracking-widest">${images.length}</span>` : ''}
         </div>
         <div class="flex flex-col gap-1">
           <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
