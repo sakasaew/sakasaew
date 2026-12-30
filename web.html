@@ -215,9 +215,9 @@
               <thead>
                 <tr>
                   <td class="w-[31%] max-[359px]:w-[34%] lg:w-[42%]"></td>
-                  <th scope="col" class="py-3 px-1 max-[359px]:px-0 font-mincho font-normal leading-relaxed text-black"><span class="inline-block text-left"><span class="whitespace-nowrap">ちょこっと、</span><br><span class="whitespace-nowrap">おまかせ</span></span></th>
-                  <th scope="col" class="py-3 px-1 max-[359px]:px-0 font-mincho font-normal leading-relaxed text-black"><span class="inline-block text-left"><span class="whitespace-nowrap">つくって、</span><br><span class="whitespace-nowrap">おまかせ</span></span></th>
-                  <th scope="col" class="py-3 px-1 max-[359px]:px-0 font-mincho font-normal leading-relaxed text-black"><span class="inline-block text-left"><span class="whitespace-nowrap">しっかり、</span><br><span class="whitespace-nowrap">おまかせ</span></span></th>
+                  <th scope="col" class="font-mincho font-normal leading-relaxed text-black"><a href="#plan-chokotto" class="block py-3 px-1 max-[359px]:px-0 hover:opacity-60 transition-opacity lg:pointer-events-none"><span class="inline-block text-left"><span class="whitespace-nowrap">ちょこっと、</span><br><span class="whitespace-nowrap">おまかせ</span></span></a></th>
+                  <th scope="col" class="font-mincho font-normal leading-relaxed text-black"><a href="#plan-tsukutte" class="block py-3 px-1 max-[359px]:px-0 hover:opacity-60 transition-opacity lg:pointer-events-none"><span class="inline-block text-left"><span class="whitespace-nowrap">つくって、</span><br><span class="whitespace-nowrap">おまかせ</span></span></a></th>
+                  <th scope="col" class="font-mincho font-normal leading-relaxed text-black"><a href="#plan-shikkari" class="block py-3 px-1 max-[359px]:px-0 hover:opacity-60 transition-opacity lg:pointer-events-none"><span class="inline-block text-left"><span class="whitespace-nowrap">しっかり、</span><br><span class="whitespace-nowrap">おまかせ</span></span></a></th>
                 </tr>
               </thead>
               <tbody>
@@ -364,7 +364,7 @@
 
           <!-- プランの説明 -->
           <div class="lg:col-span-5 flex flex-col gap-4">
-            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div id="plan-chokotto" class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 scroll-mt-4 reveal">
               <p class="self-start text-[11px] leading-relaxed rounded-full bg-pale text-muted px-3 py-0.5">今のサイトの更新をしたい</p>
               <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">ちょこっと、<span class="inline-block">おまかせ</span></h4>
               <p class="text-sm text-muted">月額 5,000円（税別）</p>
@@ -394,7 +394,7 @@
                 </a>
               </div>
             </div>
-            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div id="plan-tsukutte" class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 scroll-mt-4 reveal">
               <p class="self-start text-[11px] leading-relaxed rounded-full bg-pale text-muted px-3 py-0.5">新規で作って、更新もしたい</p>
               <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">つくって、<span class="inline-block">おまかせ</span></h4>
               <p class="text-sm text-muted">月額 10,000円（税別）/ <span class="inline-block">1年契約・初期費用ゼロ</span></p>
@@ -432,7 +432,7 @@
                 </a>
               </div>
             </div>
-            <div class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 reveal">
+            <div id="plan-shikkari" class="relative bg-white border border-gray-200 p-6 flex flex-col gap-2 scroll-mt-4 reveal">
               <p class="self-start text-[11px] leading-relaxed rounded-full bg-pale text-muted px-3 py-0.5">リニューアルも！サイトを育てたい</p>
               <h4 class="text-xl lg:text-lg xl:text-xl font-mincho tracking-wide">しっかり、<span class="inline-block">おまかせ</span></h4>
               <p class="text-sm text-muted">月額 15,000円（税別）/ 先着10件限定</p>
