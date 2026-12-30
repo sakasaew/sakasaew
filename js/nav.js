@@ -1,5 +1,6 @@
 /* ── ハンバーガーメニュー（全ページ共通） ──
    開く: カーテン（clip-path）＋リンクが順番に浮かぶ＋背景を暗くする */
+const header    = document.querySelector('.site-header');
 const menuBtn   = document.getElementById('menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 const bar1 = document.getElementById('bar1');
@@ -13,9 +14,9 @@ const items = [...mobileMenu.querySelectorAll('li')];
 const desktopQuery = window.matchMedia('(min-width: 768px)');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-// 暗幕（ヘッダーの下にだけ敷く。タップでメニューを閉じる）
+// 暗幕（ヘッダーの下に見える。タップでメニューを閉じる）
 const overlay = document.createElement('div');
-overlay.style.cssText = 'position:fixed;left:0;right:0;top:64px;bottom:0;z-index:40;background:rgba(0,0,0,.15);display:none';
+overlay.style.cssText = 'position:fixed;left:0;right:0;top:0;bottom:0;z-index:40;background:rgba(0,0,0,.15);display:none';
 document.body.appendChild(overlay);
 
 let menuOpen = false;
@@ -40,6 +41,7 @@ function setBars(open) {
   bar2.style.opacity   = open ? '0' : '1';
   bar3.style.transform = open ? 'translateY(-6px) rotate(-45deg)' : '';
   menuBtn.setAttribute('aria-expanded', String(open));
+  header.classList.toggle('is-open', open);
 }
 
 function animateMenu(open) {
@@ -107,3 +109,16 @@ desktopQuery.addEventListener('change', e => {
 
 // フッターの年号を今の年にする（HTML に書いた年は、JS が動かないときの表示）
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+// スクロールに合わせたヘッダーの変化（下へ: 隠れる / 上へ: 低くなって出る）
+let lastY = window.scrollY;
+function updateHeader() {
+  const y = Math.max(window.scrollY, 0); // iOS の引っ張りで負にならないように
+  header.classList.toggle('is-scrolled', y > 40);
+  if (y <= 120 || menuOpen) header.classList.remove('is-hidden');
+  if (Math.abs(y - lastY) <= 4) return; // 指の細かな揺れは無視する
+  if (y > 120 && !menuOpen) header.classList.toggle('is-hidden', y > lastY);
+  lastY = y;
+}
+window.addEventListener('scroll', updateHeader, { passive: true });
+updateHeader();

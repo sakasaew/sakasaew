@@ -5,7 +5,7 @@
   let ticking = false;
 
   function tick() {
-    img.style.transform = 'translateY(calc(-30% + ' + (window.scrollY * 0.2) + 'px))';
+    img.style.transform = 'translateY(calc(-34% + ' + (window.scrollY * 0.2) + 'px))';
     ticking = false;
   }
 
