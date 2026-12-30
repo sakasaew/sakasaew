@@ -84,7 +84,7 @@ select option { padding: 10px 8px; }
 .site-header nav { transition: height 0.35s; }
 .site-header nav img { transition: filter 0.35s; }
 /* 白い帯の形は1つだけ。写真のないページは最初からこの形 */
-.site-header.is-scrolled, .site-header:not(.header-clear) { border-color: transparent; box-shadow: 0 2px 14px rgb(38 36 51 / 0.08); }
+.site-header.is-scrolled, .site-header:not(.header-clear) { border-color: transparent; box-shadow: 0 1px 6px rgb(38 36 51 / 0.07); }
 .site-header.is-scrolled nav, .site-header:not(.header-clear) nav { height: 52px; }
 .site-header.is-hidden:not(:has(:focus-visible)) { transform: translateY(-100%); box-shadow: none; }
 /* JS が使えないときは、白い帯のままにする */
