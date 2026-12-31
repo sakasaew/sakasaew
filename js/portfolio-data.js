@@ -94,7 +94,7 @@ const graphicItems = [
     images:   [{ src: 'images/tanaka-kgs-namecard.webp', alt: '株式会社田中工業所 名刺' }],
   },
   {
-    tag:      'Visual Identity / Business Card',
+    tag:      'Brand Identity / Business Card',
     title:    'Little Flower Coffee',
     desc:     '変形名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://www.instagram.com/littleflowercoffee/',
@@ -131,7 +131,7 @@ const graphicItems = [
 // ロゴ・CI / VI
 const identityItems = [
   {
-    tag:      'Visual Identity',
+    tag:      'Logo Design',
     title:    'テックプレッソ株式会社',
     desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
     url:      'https://tecpresso.co.jp/',
@@ -147,7 +147,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'Visual Identity / Corporate Identity',
+    tag:      'Brand Identity / Corporate Identity',
     title:    '株式会社田中工業所',
     desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
     url:      'https://tanaka-kgs.co.jp/',
@@ -171,7 +171,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'Visual Identity',
+    tag:      'Logo Design',
     title:    'まるまど',
     desc:     'VIデザイン制作／ディレクション／ブランディング相談',
     url:      'https://www.instagram.com/marumado_cafe/',
