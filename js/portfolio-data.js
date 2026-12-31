@@ -5,19 +5,19 @@
 
 const webItems = [
   {
-    tag:   'Corporate Site',
+    tag:   'Corporate Website',
     title: '株式会社山村書店コーポレートサイト',
     desc:  '（我が書店です）サイト設計／ディレクション／デザイン／CMS管理／CI制作／UX及びDX監修',
     url:   'https://www.yamamurabook.shop/',
   },
   {
-    tag:   'Corporate Site',
+    tag:   'Corporate Website',
     title: 'KUMADE株式会社コーポレートサイト',
     desc:  'サイト設計／ディレクション／デザイン／CMS管理／CI制作',
     url:   'https://kumade-kk.com/',
   },
   {
-    tag:   'Corporate Site',
+    tag:   'Corporate Website',
     title: '株式会社MEBAEコーポレートサイト',
     desc:  'サイト設計／ディレクション／デザイン／CMS管理／CI制作',
     url:   'https://mebae-re.com/',
