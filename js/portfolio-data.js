@@ -94,7 +94,7 @@ const graphicItems = [
     images:   [{ src: 'images/tanaka-kgs-namecard.webp', alt: '株式会社田中工業所 名刺' }],
   },
   {
-    tag:      'VI / Business Card',
+    tag:      'Visual Identity / Business Card',
     title:    'Little Flower Coffee',
     desc:     '変形名刺デザイン制作／ディレクション／VI・ブランディング相談',
     url:      'https://www.instagram.com/littleflowercoffee/',
@@ -131,7 +131,7 @@ const graphicItems = [
 // ロゴ・CI / VI
 const identityItems = [
   {
-    tag:      'VI',
+    tag:      'Visual Identity',
     title:    'テックプレッソ株式会社',
     desc:     'VI（サービスロゴ）デザイン制作／ディレクション',
     url:      'https://tecpresso.co.jp/',
@@ -139,7 +139,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'CI',
+    tag:      'Corporate Identity',
     title:    '柳ヶ瀬技研株式会社',
     desc:     'CIデザイン制作／ディレクション',
     url:      'https://yanagase.tech/',
@@ -147,7 +147,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'VI / CI',
+    tag:      'Visual Identity / Corporate Identity',
     title:    '株式会社田中工業所',
     desc:     'CI・看板・名刺デザイン制作／ディレクション／ブランディング相談',
     url:      'https://tanaka-kgs.co.jp/',
@@ -155,7 +155,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'CI / Business Card',
+    tag:      'Corporate Identity / Business Card',
     title:    '株式会社MEBAE',
     desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
     url:      'https://mebae-re.com/',
@@ -163,7 +163,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'CI / Business Card',
+    tag:      'Corporate Identity / Business Card',
     title:    'KUMADE株式会社',
     desc:     'CI・名刺デザイン制作／ディレクション／ブランディング相談',
     url:      'https://kumade-kk.com/',
@@ -171,7 +171,7 @@ const identityItems = [
     contain:  true,
   },
   {
-    tag:      'VI',
+    tag:      'Visual Identity',
     title:    'まるまど',
     desc:     'VIデザイン制作／ディレクション／ブランディング相談',
     url:      'https://www.instagram.com/marumado_cafe/',
@@ -186,6 +186,10 @@ const withBreaks = (text) => text
   .replace(/(／|・|、|）|株式会社|工場に|からも|向け)/g, '$1<wbr>')
   .replace(/(（|株式会社|デザイン|ディレクション|ブランディング|制作|相談|監修|管理|コーポレート|サイト|パンフレット|ポスター|画像|三つ折り|サービス|専用|マイスター|ジャケット|ポール|ステリ|感染症|モントリート|LP)/g, '<wbr>$1');
 const KEEP = 'max-md:break-keep max-md:[overflow-wrap:anywhere]';
+// 分類名が長いときは「/」の後ろで折り返し、単語のかたまりは途中で切らない
+const tagHtml = (tag) => tag.split(' / ')
+  .map((part, i, all) => `<span class="inline-block">${part}${i < all.length - 1 ? ' /' : ''}</span>`)
+  .join(' ');
 
 /* ── レンダリング ── */
 
@@ -194,7 +198,7 @@ function renderWebItems(container) {
     container.insertAdjacentHTML('beforeend', `
       <a href="${url}" target="_blank" rel="noopener"
          class="group bg-white p-4 md:p-6 flex flex-col gap-3 hover:bg-gray-50 transition-colors">
-        <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
+        <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem]">${tagHtml(tag)}</span>
         <h3 class="text-base font-medium group-hover:text-footer transition-colors ${KEEP}">${withBreaks(title)}</h3>
         <p class="text-sm text-muted leading-relaxed ${KEEP}">${withBreaks(desc)}</p>
         <span class="text-muted group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform mt-auto pt-2"><svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M5 3h4v4"/></svg></span>
@@ -218,7 +222,7 @@ function renderImageItems(container, items) {
           ${multi ? `<span class="absolute bottom-2 right-2 bg-overlay/50 text-white text-xs px-1.5 py-0.5 tracking-widest">${images.length}</span>` : ''}
         </div>
         <div class="flex flex-col gap-1">
-          <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem] max-md:whitespace-nowrap">${tag}</span>
+          <span class="text-xs tracking-[0.2rem] text-muted max-md:text-[0.625rem] max-md:tracking-[0.1rem]">${tagHtml(tag)}</span>
           ${url ? `<a href="${url}" target="_blank" rel="noopener" class="group inline-flex items-center gap-1 hover:text-footer transition-colors">
             <h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>${extIcon}
           </a>` : `<h3 class="text-sm font-medium min-w-0 ${KEEP}">${withBreaks(title)}</h3>`}
